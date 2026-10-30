@@ -1,0 +1,2561 @@
+{
+  "case_count": 30,
+  "nonzero_fold_cases_before": 30,
+  "nonzero_fold_cases_after": 0,
+  "shared_nuts_baseline_fold_before": 0.6899499836284311,
+  "shared_nuts_baseline_fold_after": 0,
+  "shared_nuts_call_ev_bb": 3,
+  "scope": "Five known unbeatable river classes, both positions and all three policy tabs. Eight worlds, seed 7. Explicit rules, not learned strength.",
+  "rows": [
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3211188666144589,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5241405550028242,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15474057838271701,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.22139697565930228,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.62590261051904,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15270041382165786,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5330980131085811,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.30348313365583335,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16341885323558555,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3146812892414774,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5411994310757814,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14411927968274119,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.20852431654930115,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6583312379361059,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13314444551459292,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "quads",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ac",
+          "Ad",
+          "Ks",
+          "7h",
+          "2c"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5330980131085811,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.30348313365583335,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16341885323558555,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.35511274464085374,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4987685692482608,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14611868611088552,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.23205529142541098,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6121176134637104,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1558270951108787,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.606745592362663,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.25561220039967675,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13764220723766027,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3483669302177565,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5157685794464288,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13586449033581463,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2185878667357733,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6443992306053873,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13701290265883945,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_flush",
+      "spot": {
+        "hole": [
+          "As",
+          "6s"
+        ],
+        "board": [
+          "Ks",
+          "8s",
+          "3s",
+          "5h",
+          "2d"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.606745592362663,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.25561220039967675,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13764220723766027,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 15.548024679314455
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.38019979988383484,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.46898688156739565,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15081331854876948,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2440157267621048,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6136318146696143,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1423524585682809,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6565435039673264,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.22324354741079738,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1202129486218762,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.37269359981970157,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4849474238012402,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14235897637905817,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2290578991301555,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6447522478234411,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12618985304640343,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "nut_straight",
+      "spot": {
+        "hole": [
+          "As",
+          "Kh"
+        ],
+        "board": [
+          "Qs",
+          "Jd",
+          "Tc",
+          "7h",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6565435039673264,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.22324354741079738,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1202129486218762,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3871479406918313,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.49427830949096796,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1185737498172008,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.20378310085846213,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6610415415018579,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13517535763968003,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.7299802761950382,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.17550961220113415,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0945101116038276,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3810939035386476,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4992741160158746,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.11963198044547786,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.19177861252726067,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6895356326987772,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.11868575477396216,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "dry_top_set",
+      "spot": {
+        "hole": [
+          "As",
+          "Ah"
+        ],
+        "board": [
+          "Ad",
+          "Kh",
+          "9d",
+          "6c",
+          "2s"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 1.0,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.7299802761950382,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.17550961220113415,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 40.5,
+          "se_bb": 15.059406173077152
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0945101116038276,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 46.125,
+          "se_bb": 15.781360501734769
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 67.375,
+          "se_bb": 17.383220049395746
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3305153103733018,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.49520437732788586,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1742803122988124,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.23867983470655393,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5876226682545633,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17369749703888276,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "IP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.9864049878228732,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.008826816044876416,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.004768196132250331,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "adaptive",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.32087732110778916,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5231335074485414,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15598917144366956,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "neural",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.22464238111897458,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6242572260331837,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15110039284784169,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "board_nuts",
+      "spot": {
+        "hole": [
+          "7h",
+          "2d"
+        ],
+        "board": [
+          "As",
+          "Kd",
+          "Qh",
+          "Jc",
+          "Ts"
+        ],
+        "position": "OOP",
+        "pot_bb": 8,
+        "to_call_bb": 2,
+        "hero_commit_bb": 0,
+        "hero_stack_bb": 97,
+        "opponent_stack_bb": 95,
+        "opponent_action": "bet",
+        "opponent": "unknown",
+        "mode": "blueprint",
+        "samples": 8,
+        "depth": 1,
+        "seed": 7
+      },
+      "fold_frequency": 0.0,
+      "equity": 0.5,
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.9864049878228732,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 3.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.008826816044876416,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.004768196132250331,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 4.25,
+          "se_bb": 0.8183170883849714
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 5.5,
+          "se_bb": 0.9449111825230679
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "river_unbeatable_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 2,
+        "checkpoint_training_version": 0
+      }
+    }
+  ]
+}

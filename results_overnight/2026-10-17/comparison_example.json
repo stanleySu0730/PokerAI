@@ -1,0 +1,4293 @@
+{
+  "spot": {
+    "hole": [
+      "As",
+      "Kh"
+    ],
+    "position": "IP",
+    "hero_commit_bb": 0,
+    "opponent": "custom",
+    "opponent_action": "auto",
+    "samples": 8,
+    "depth": 1,
+    "seed": 7,
+    "player_model": {
+      "name": "Loose regular",
+      "confidence": 0.65,
+      "weights": {
+        "balanced": 0,
+        "calling_station": 70,
+        "overfolder": 0,
+        "maniac": 30,
+        "tight": 0,
+        "random": 0
+      }
+    },
+    "board": [
+      "Qs",
+      "Jh",
+      "2d"
+    ],
+    "pot_bb": 8,
+    "to_call_bb": 2,
+    "hero_stack_bb": 97,
+    "opponent_stack_bb": 95,
+    "mode": "adaptive"
+  },
+  "comparison": {
+    "comparison_type": "opponent_assumptions",
+    "reference": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.3400361254056779,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2394733125143711,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 37.375,
+          "se_bb": 24.720536214133492
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2906460518719095,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12984451020804139,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "recommended": 0,
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "bet_sizing": {
+        "max_sizes": 2,
+        "ranking": "policy_probability",
+        "pot_fractions": [
+          0.5,
+          1.0
+        ],
+        "selected_action_ids": [
+          2,
+          3
+        ],
+        "preserve_fold_call_mass": true
+      },
+      "equity": 0.75,
+      "equity_samples": 8,
+      "opponent_range": {
+        "source": "analysis_samples",
+        "grid_ranks": "AKQJT98765432",
+        "sample_count": 8,
+        "unique_combos": 7,
+        "sampling_seed": 26,
+        "available_combos": 1081,
+        "blocked_cards": [
+          "2d",
+          "Jh",
+          "Qs",
+          "Kh",
+          "As"
+        ],
+        "cells": [
+          {
+            "hand": "AA",
+            "row": 0,
+            "column": 0,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AKs",
+            "row": 0,
+            "column": 1,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AQs",
+            "row": 0,
+            "column": 2,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AJs",
+            "row": 0,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "ATs",
+            "row": 0,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A9s",
+            "row": 0,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A8s",
+            "row": 0,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A7s",
+            "row": 0,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A6s",
+            "row": 0,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A5s",
+            "row": 0,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A4s",
+            "row": 0,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A3s",
+            "row": 0,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "3d",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "A2s",
+            "row": 0,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AKo",
+            "row": 1,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KK",
+            "row": 1,
+            "column": 1,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KQs",
+            "row": 1,
+            "column": 2,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KJs",
+            "row": 1,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Jc",
+                  "Kc"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "KTs",
+            "row": 1,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K9s",
+            "row": 1,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K8s",
+            "row": 1,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K7s",
+            "row": 1,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K6s",
+            "row": 1,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K5s",
+            "row": 1,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K4s",
+            "row": 1,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K3s",
+            "row": 1,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K2s",
+            "row": 1,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AQo",
+            "row": 2,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 6,
+            "blocked_combos": 6,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Qc",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "KQo",
+            "row": 2,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QQ",
+            "row": 2,
+            "column": 2,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QJs",
+            "row": 2,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QTs",
+            "row": 2,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q9s",
+            "row": 2,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q8s",
+            "row": 2,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q7s",
+            "row": 2,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q6s",
+            "row": 2,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q5s",
+            "row": 2,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q4s",
+            "row": 2,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q3s",
+            "row": 2,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q2s",
+            "row": 2,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AJo",
+            "row": 3,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KJo",
+            "row": 3,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 6,
+            "blocked_combos": 6,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QJo",
+            "row": 3,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JJ",
+            "row": 3,
+            "column": 3,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JTs",
+            "row": 3,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J9s",
+            "row": 3,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J8s",
+            "row": 3,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J7s",
+            "row": 3,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J6s",
+            "row": 3,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J5s",
+            "row": 3,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J4s",
+            "row": 3,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J3s",
+            "row": 3,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J2s",
+            "row": 3,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "ATo",
+            "row": 4,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KTo",
+            "row": 4,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Th",
+                  "Kd"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "QTo",
+            "row": 4,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JTo",
+            "row": 4,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "TT",
+            "row": 4,
+            "column": 4,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T9s",
+            "row": 4,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T8s",
+            "row": 4,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T7s",
+            "row": 4,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T6s",
+            "row": 4,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T5s",
+            "row": 4,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "5d",
+                  "Td"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "T4s",
+            "row": 4,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T3s",
+            "row": 4,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T2s",
+            "row": 4,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A9o",
+            "row": 5,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K9o",
+            "row": 5,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q9o",
+            "row": 5,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J9o",
+            "row": 5,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T9o",
+            "row": 5,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "99",
+            "row": 5,
+            "column": 5,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "98s",
+            "row": 5,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "97s",
+            "row": 5,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "96s",
+            "row": 5,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "95s",
+            "row": 5,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "94s",
+            "row": 5,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "93s",
+            "row": 5,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "92s",
+            "row": 5,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A8o",
+            "row": 6,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K8o",
+            "row": 6,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q8o",
+            "row": 6,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J8o",
+            "row": 6,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T8o",
+            "row": 6,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "98o",
+            "row": 6,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "88",
+            "row": 6,
+            "column": 6,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "87s",
+            "row": 6,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "86s",
+            "row": 6,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "85s",
+            "row": 6,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "84s",
+            "row": 6,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "83s",
+            "row": 6,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "82s",
+            "row": 6,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A7o",
+            "row": 7,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K7o",
+            "row": 7,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q7o",
+            "row": 7,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J7o",
+            "row": 7,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T7o",
+            "row": 7,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "97o",
+            "row": 7,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "87o",
+            "row": 7,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "77",
+            "row": 7,
+            "column": 7,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "76s",
+            "row": 7,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "75s",
+            "row": 7,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "74s",
+            "row": 7,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "73s",
+            "row": 7,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "72s",
+            "row": 7,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A6o",
+            "row": 8,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "6s",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "K6o",
+            "row": 8,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q6o",
+            "row": 8,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J6o",
+            "row": 8,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T6o",
+            "row": 8,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "96o",
+            "row": 8,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "86o",
+            "row": 8,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "76o",
+            "row": 8,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "66",
+            "row": 8,
+            "column": 8,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "65s",
+            "row": 8,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "64s",
+            "row": 8,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "63s",
+            "row": 8,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "62s",
+            "row": 8,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A5o",
+            "row": 9,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K5o",
+            "row": 9,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q5o",
+            "row": 9,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J5o",
+            "row": 9,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T5o",
+            "row": 9,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "95o",
+            "row": 9,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "85o",
+            "row": 9,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "75o",
+            "row": 9,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "65o",
+            "row": 9,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "55",
+            "row": 9,
+            "column": 9,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "54s",
+            "row": 9,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "53s",
+            "row": 9,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "52s",
+            "row": 9,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A4o",
+            "row": 10,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K4o",
+            "row": 10,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q4o",
+            "row": 10,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J4o",
+            "row": 10,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T4o",
+            "row": 10,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "94o",
+            "row": 10,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "84o",
+            "row": 10,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "74o",
+            "row": 10,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "64o",
+            "row": 10,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "54o",
+            "row": 10,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 2,
+            "sample_weight": 0.25,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "4h",
+                  "5d"
+                ],
+                "count": 2,
+                "weight": 0.25
+              }
+            ]
+          },
+          {
+            "hand": "44",
+            "row": 10,
+            "column": 10,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "43s",
+            "row": 10,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "42s",
+            "row": 10,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A3o",
+            "row": 11,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K3o",
+            "row": 11,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q3o",
+            "row": 11,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J3o",
+            "row": 11,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T3o",
+            "row": 11,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "93o",
+            "row": 11,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "83o",
+            "row": 11,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "73o",
+            "row": 11,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "63o",
+            "row": 11,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "53o",
+            "row": 11,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "43o",
+            "row": 11,
+            "column": 10,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "33",
+            "row": 11,
+            "column": 11,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "32s",
+            "row": 11,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A2o",
+            "row": 12,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K2o",
+            "row": 12,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q2o",
+            "row": 12,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J2o",
+            "row": 12,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T2o",
+            "row": 12,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "92o",
+            "row": 12,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "82o",
+            "row": 12,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "72o",
+            "row": 12,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "62o",
+            "row": 12,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "52o",
+            "row": 12,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "42o",
+            "row": 12,
+            "column": 10,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "32o",
+            "row": 12,
+            "column": 11,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "22",
+            "row": 12,
+            "column": 12,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          }
+        ],
+        "notes": [
+          "Histogram of the actual opponent hands used for sampled EV and showdown equity.",
+          "Finite-particle samples with replacement; empty cells can still be possible.",
+          "Adaptive strategy search uses separate samples. This is not a solved or entered range."
+        ]
+      },
+      "pot_bb": 8.0,
+      "pot_odds": 0.2,
+      "spr": 11.875,
+      "made_hand": "high card",
+      "street": "Flop",
+      "mode": "adaptive",
+      "trained_stack_bb": 100.0,
+      "opponent": "unknown",
+      "player_model": {
+        "name": "Unknown",
+        "weights": {
+          "balanced": 0.16666666666666666,
+          "calling_station": 0.16666666666666666,
+          "overfolder": 0.16666666666666666,
+          "maniac": 0.16666666666666666,
+          "tight": 0.16666666666666666,
+          "random": 0.16666666666666666
+        },
+        "confidence": 0.0,
+        "evidence_source": "manual_assumption",
+        "observed_hands": 0
+      },
+      "search_used": true,
+      "samples": 8,
+      "depth": 1,
+      "opponent_action": "bet",
+      "selected_opponent_action": "auto",
+      "elapsed_ms": 96.33319999556988,
+      "cached": false,
+      "values_cached": false,
+      "history": [
+        {
+          "player": "Opponent",
+          "kind": "raise",
+          "action": "bet",
+          "amount_bb": 2.0,
+          "raise_to_bb": 2.0,
+          "street": 1
+        }
+      ],
+      "notes": [
+        "Earlier-street action history is unspecified; the current-street line is reconstructed from your node inputs.",
+        "At most two bet/raise sizes are retained by policy weight; fold and check/call mass is preserved.",
+        "Opponent profile is a scenario assumption, not evidence learned from this spot.",
+        "Action values and showdown equity are sampled estimates. GTO strength remains unverified."
+      ]
+    },
+    "selected": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.22311465244416162,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.16415470944969776,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 45.5,
+          "se_bb": 25.686989480502156
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.23187484088007987,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 41.75,
+          "se_bb": 24.526771087935728
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.38085579722606083,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 53.0,
+          "se_bb": 32.732683535398856
+        }
+      ],
+      "recommended": 4,
+      "other_actions": [
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 36.125,
+          "se_bb": 28.04552262457796
+        }
+      ],
+      "bet_sizing": {
+        "max_sizes": 2,
+        "ranking": "policy_probability",
+        "pot_fractions": [
+          0.5,
+          1.0
+        ],
+        "selected_action_ids": [
+          2,
+          4
+        ],
+        "preserve_fold_call_mass": true
+      },
+      "equity": 0.75,
+      "equity_samples": 8,
+      "opponent_range": {
+        "source": "analysis_samples",
+        "grid_ranks": "AKQJT98765432",
+        "sample_count": 8,
+        "unique_combos": 7,
+        "sampling_seed": 26,
+        "available_combos": 1081,
+        "blocked_cards": [
+          "2d",
+          "Jh",
+          "Qs",
+          "Kh",
+          "As"
+        ],
+        "cells": [
+          {
+            "hand": "AA",
+            "row": 0,
+            "column": 0,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AKs",
+            "row": 0,
+            "column": 1,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AQs",
+            "row": 0,
+            "column": 2,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AJs",
+            "row": 0,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "ATs",
+            "row": 0,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A9s",
+            "row": 0,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A8s",
+            "row": 0,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A7s",
+            "row": 0,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A6s",
+            "row": 0,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A5s",
+            "row": 0,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A4s",
+            "row": 0,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A3s",
+            "row": 0,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "3d",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "A2s",
+            "row": 0,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AKo",
+            "row": 1,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KK",
+            "row": 1,
+            "column": 1,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KQs",
+            "row": 1,
+            "column": 2,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KJs",
+            "row": 1,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Jc",
+                  "Kc"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "KTs",
+            "row": 1,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K9s",
+            "row": 1,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K8s",
+            "row": 1,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K7s",
+            "row": 1,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K6s",
+            "row": 1,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K5s",
+            "row": 1,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K4s",
+            "row": 1,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K3s",
+            "row": 1,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K2s",
+            "row": 1,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AQo",
+            "row": 2,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 6,
+            "blocked_combos": 6,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Qc",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "KQo",
+            "row": 2,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QQ",
+            "row": 2,
+            "column": 2,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QJs",
+            "row": 2,
+            "column": 3,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QTs",
+            "row": 2,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q9s",
+            "row": 2,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q8s",
+            "row": 2,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q7s",
+            "row": 2,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q6s",
+            "row": 2,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q5s",
+            "row": 2,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q4s",
+            "row": 2,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q3s",
+            "row": 2,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q2s",
+            "row": 2,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "AJo",
+            "row": 3,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KJo",
+            "row": 3,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 6,
+            "blocked_combos": 6,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "QJo",
+            "row": 3,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JJ",
+            "row": 3,
+            "column": 3,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JTs",
+            "row": 3,
+            "column": 4,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J9s",
+            "row": 3,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J8s",
+            "row": 3,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J7s",
+            "row": 3,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J6s",
+            "row": 3,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J5s",
+            "row": 3,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J4s",
+            "row": 3,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J3s",
+            "row": 3,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J2s",
+            "row": 3,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 2,
+            "blocked_combos": 2,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "ATo",
+            "row": 4,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "KTo",
+            "row": 4,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "Th",
+                  "Kd"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "QTo",
+            "row": 4,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "JTo",
+            "row": 4,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "TT",
+            "row": 4,
+            "column": 4,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T9s",
+            "row": 4,
+            "column": 5,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T8s",
+            "row": 4,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T7s",
+            "row": 4,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T6s",
+            "row": 4,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T5s",
+            "row": 4,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "5d",
+                  "Td"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "T4s",
+            "row": 4,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T3s",
+            "row": 4,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T2s",
+            "row": 4,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A9o",
+            "row": 5,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K9o",
+            "row": 5,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q9o",
+            "row": 5,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J9o",
+            "row": 5,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T9o",
+            "row": 5,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "99",
+            "row": 5,
+            "column": 5,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "98s",
+            "row": 5,
+            "column": 6,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "97s",
+            "row": 5,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "96s",
+            "row": 5,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "95s",
+            "row": 5,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "94s",
+            "row": 5,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "93s",
+            "row": 5,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "92s",
+            "row": 5,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A8o",
+            "row": 6,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K8o",
+            "row": 6,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q8o",
+            "row": 6,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J8o",
+            "row": 6,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T8o",
+            "row": 6,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "98o",
+            "row": 6,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "88",
+            "row": 6,
+            "column": 6,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "87s",
+            "row": 6,
+            "column": 7,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "86s",
+            "row": 6,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "85s",
+            "row": 6,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "84s",
+            "row": 6,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "83s",
+            "row": 6,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "82s",
+            "row": 6,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A7o",
+            "row": 7,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K7o",
+            "row": 7,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q7o",
+            "row": 7,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J7o",
+            "row": 7,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T7o",
+            "row": 7,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "97o",
+            "row": 7,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "87o",
+            "row": 7,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "77",
+            "row": 7,
+            "column": 7,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "76s",
+            "row": 7,
+            "column": 8,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "75s",
+            "row": 7,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "74s",
+            "row": 7,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "73s",
+            "row": 7,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "72s",
+            "row": 7,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A6o",
+            "row": 8,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 1,
+            "sample_weight": 0.125,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "6s",
+                  "Ad"
+                ],
+                "count": 1,
+                "weight": 0.125
+              }
+            ]
+          },
+          {
+            "hand": "K6o",
+            "row": 8,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q6o",
+            "row": 8,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J6o",
+            "row": 8,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T6o",
+            "row": 8,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "96o",
+            "row": 8,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "86o",
+            "row": 8,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "76o",
+            "row": 8,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "66",
+            "row": 8,
+            "column": 8,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "65s",
+            "row": 8,
+            "column": 9,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "64s",
+            "row": 8,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "63s",
+            "row": 8,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "62s",
+            "row": 8,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A5o",
+            "row": 9,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K5o",
+            "row": 9,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q5o",
+            "row": 9,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J5o",
+            "row": 9,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T5o",
+            "row": 9,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "95o",
+            "row": 9,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "85o",
+            "row": 9,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "75o",
+            "row": 9,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "65o",
+            "row": 9,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "55",
+            "row": 9,
+            "column": 9,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "54s",
+            "row": 9,
+            "column": 10,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "53s",
+            "row": 9,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "52s",
+            "row": 9,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A4o",
+            "row": 10,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K4o",
+            "row": 10,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q4o",
+            "row": 10,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J4o",
+            "row": 10,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T4o",
+            "row": 10,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "94o",
+            "row": 10,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "84o",
+            "row": 10,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "74o",
+            "row": 10,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "64o",
+            "row": 10,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "54o",
+            "row": 10,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 2,
+            "sample_weight": 0.25,
+            "sampled_combos": [
+              {
+                "cards": [
+                  "4h",
+                  "5d"
+                ],
+                "count": 2,
+                "weight": 0.25
+              }
+            ]
+          },
+          {
+            "hand": "44",
+            "row": 10,
+            "column": 10,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "43s",
+            "row": 10,
+            "column": 11,
+            "total_combos": 4,
+            "available_combos": 4,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "42s",
+            "row": 10,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A3o",
+            "row": 11,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K3o",
+            "row": 11,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q3o",
+            "row": 11,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J3o",
+            "row": 11,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T3o",
+            "row": 11,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "93o",
+            "row": 11,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "83o",
+            "row": 11,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "73o",
+            "row": 11,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "63o",
+            "row": 11,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "53o",
+            "row": 11,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "43o",
+            "row": 11,
+            "column": 10,
+            "total_combos": 12,
+            "available_combos": 12,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "33",
+            "row": 11,
+            "column": 11,
+            "total_combos": 6,
+            "available_combos": 6,
+            "blocked_combos": 0,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "32s",
+            "row": 11,
+            "column": 12,
+            "total_combos": 4,
+            "available_combos": 3,
+            "blocked_combos": 1,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "A2o",
+            "row": 12,
+            "column": 0,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "K2o",
+            "row": 12,
+            "column": 1,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "Q2o",
+            "row": 12,
+            "column": 2,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "J2o",
+            "row": 12,
+            "column": 3,
+            "total_combos": 12,
+            "available_combos": 7,
+            "blocked_combos": 5,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "T2o",
+            "row": 12,
+            "column": 4,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "92o",
+            "row": 12,
+            "column": 5,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "82o",
+            "row": 12,
+            "column": 6,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "72o",
+            "row": 12,
+            "column": 7,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "62o",
+            "row": 12,
+            "column": 8,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "52o",
+            "row": 12,
+            "column": 9,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "42o",
+            "row": 12,
+            "column": 10,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "32o",
+            "row": 12,
+            "column": 11,
+            "total_combos": 12,
+            "available_combos": 9,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          },
+          {
+            "hand": "22",
+            "row": 12,
+            "column": 12,
+            "total_combos": 6,
+            "available_combos": 3,
+            "blocked_combos": 3,
+            "sample_count": 0,
+            "sample_weight": 0.0,
+            "sampled_combos": []
+          }
+        ],
+        "notes": [
+          "Histogram of the actual opponent hands used for sampled EV and showdown equity.",
+          "Finite-particle samples with replacement; empty cells can still be possible.",
+          "Adaptive strategy search uses separate samples. This is not a solved or entered range."
+        ]
+      },
+      "pot_bb": 8.0,
+      "pot_odds": 0.2,
+      "spr": 11.875,
+      "made_hand": "high card",
+      "street": "Flop",
+      "mode": "adaptive",
+      "trained_stack_bb": 100.0,
+      "opponent": "custom",
+      "player_model": {
+        "name": "Loose regular",
+        "weights": {
+          "balanced": 0.0,
+          "calling_station": 0.7,
+          "overfolder": 0.0,
+          "maniac": 0.3,
+          "tight": 0.0,
+          "random": 0.0
+        },
+        "confidence": 0.65,
+        "evidence_source": "manual_assumption",
+        "observed_hands": 0
+      },
+      "search_used": true,
+      "samples": 8,
+      "depth": 1,
+      "opponent_action": "bet",
+      "selected_opponent_action": "auto",
+      "elapsed_ms": 169.61179999634624,
+      "cached": false,
+      "values_cached": false,
+      "history": [
+        {
+          "player": "Opponent",
+          "kind": "raise",
+          "action": "bet",
+          "amount_bb": 2.0,
+          "raise_to_bb": 2.0,
+          "street": 1
+        }
+      ],
+      "notes": [
+        "Earlier-street action history is unspecified; the current-street line is reconstructed from your node inputs.",
+        "At most two bet/raise sizes are retained by policy weight; fold and check/call mass is preserved.",
+        "Opponent profile is a scenario assumption, not evidence learned from this spot.",
+        "Action values and showdown equity are sampled estimates. GTO strength remains unverified."
+      ]
+    },
+    "rows": [
+      {
+        "id": 0,
+        "label": "Fold",
+        "reference": {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.3400361254056779,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        "selected": {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.22311465244416162,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        "frequency_delta_pp": -11.692147296151628,
+        "ev_shift_bb": 0.0
+      },
+      {
+        "id": 1,
+        "label": "Call",
+        "reference": {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2394733125143711,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 37.375,
+          "se_bb": 24.720536214133492
+        },
+        "selected": {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.16415470944969776,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 45.5,
+          "se_bb": 25.686989480502156
+        },
+        "frequency_delta_pp": -7.531860306467333,
+        "ev_shift_bb": 8.125
+      },
+      {
+        "id": 2,
+        "label": "Raise 50% pot",
+        "reference": {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2906460518719095,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        "selected": {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.23187484088007987,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 41.75,
+          "se_bb": 24.526771087935728
+        },
+        "frequency_delta_pp": -5.877121099182964,
+        "ev_shift_bb": -13.75
+      },
+      {
+        "id": 3,
+        "label": "Raise pot",
+        "reference": {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12984451020804139,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        "selected": {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 36.125,
+          "se_bb": 28.04552262457796
+        },
+        "frequency_delta_pp": -12.984451020804139,
+        "ev_shift_bb": -19.375
+      },
+      {
+        "id": 4,
+        "label": "All-in",
+        "reference": {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        "selected": {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.38085579722606083,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 53.0,
+          "se_bb": 32.732683535398856
+        },
+        "frequency_delta_pp": 38.085579722606084,
+        "ev_shift_bb": -2.5
+      }
+    ],
+    "other_rows": [],
+    "policy_mode": "adaptive",
+    "seed": 7,
+    "samples": 8,
+    "depth": 1,
+    "reference_label": "Unknown \u00b7 mixed prior",
+    "selected_label": "Loose regular",
+    "equity_shift_pp": 0.0,
+    "elapsed_ms": 266.2488000059966,
+    "notes": [
+      "Same node, policy mode, seed, sample count and search depth in both columns.",
+      "Reference uses the six-style mixed prior with zero assumption strength; selected uses your player model.",
+      "Each column uses its own assumed opponent cards and continuation actions. The same seed does not guarantee matching sampled hands; no paired uncertainty is computed.",
+      "EV shifts describe sensitivity to model assumptions, not profit gains or measured exploitability.",
+      "The Baseline policy tab keeps the same frequencies across models; its sampled EVs can still change.",
+      "These research policies and the unknown-opponent reference are not verified GTO solutions."
+    ]
+  }
+}

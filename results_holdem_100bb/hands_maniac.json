@@ -1,0 +1,1657 @@
+[
+  {
+    "hand": 1,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      32,
+      40
+    ],
+    "board": [
+      2,
+      23,
+      26,
+      6,
+      25
+    ],
+    "opponent_hole_at_showdown": [
+      3,
+      46
+    ],
+    "net_bb": -100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 32,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 104,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 92,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 2,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      30,
+      33
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -4.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 16,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 3,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      15,
+      19
+    ],
+    "board": [
+      2,
+      23,
+      50,
+      10,
+      44
+    ],
+    "opponent_hole_at_showdown": [
+      21,
+      0
+    ],
+    "net_bb": -72.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 24,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 48,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 72,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 3,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 3,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 4,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      1,
+      45
+    ],
+    "board": [
+      37,
+      13,
+      21,
+      46
+    ],
+    "opponent_hole_at_showdown": null,
+    "net_bb": 36.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 18,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 18,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 36,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 108,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 5,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      49,
+      47
+    ],
+    "board": [
+      51,
+      30,
+      4,
+      10,
+      26
+    ],
+    "opponent_hole_at_showdown": [
+      11,
+      45
+    ],
+    "net_bb": 100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 2,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 3,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 3,
+        "kind": "raise",
+        "raise_to": 24,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 3,
+        "kind": "raise",
+        "raise_to": 60,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 3,
+        "kind": "raise",
+        "raise_to": 132,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 3,
+        "kind": "raise",
+        "raise_to": 188,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 3,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 6,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      37,
+      12
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -4.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 7,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      43,
+      24
+    ],
+    "board": [
+      0,
+      14,
+      20
+    ],
+    "opponent_hole_at_showdown": null,
+    "net_bb": 6.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 188,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 8,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      39,
+      26
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -1.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 9,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      39,
+      12
+    ],
+    "board": [
+      11,
+      20,
+      30,
+      26,
+      41
+    ],
+    "opponent_hole_at_showdown": [
+      15,
+      14
+    ],
+    "net_bb": -100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 10,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      19,
+      20
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -2.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 11,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      29,
+      9
+    ],
+    "board": [
+      25,
+      24,
+      44,
+      12,
+      16
+    ],
+    "opponent_hole_at_showdown": [
+      33,
+      51
+    ],
+    "net_bb": -100.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 30,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 164,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 12,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      23,
+      6
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -2.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 13,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      26,
+      8
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -2.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 14,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      16,
+      6
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -1.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 15,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      16,
+      36
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -3.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 16,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      29,
+      2
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -0.5,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 17,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      31,
+      24
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": 1.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 18,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      17,
+      36
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -1.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 19,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      48,
+      46
+    ],
+    "board": [
+      35,
+      41,
+      20,
+      32,
+      16
+    ],
+    "opponent_hole_at_showdown": [
+      33,
+      29
+    ],
+    "net_bb": -100.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 20,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      27,
+      7
+    ],
+    "board": [
+      43,
+      0,
+      4,
+      36,
+      33
+    ],
+    "opponent_hole_at_showdown": [
+      47,
+      50
+    ],
+    "net_bb": -100.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 24,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 176,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 21,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      14,
+      8
+    ],
+    "board": [
+      41,
+      28,
+      15,
+      26,
+      33
+    ],
+    "opponent_hole_at_showdown": [
+      13,
+      19
+    ],
+    "net_bb": 0.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 16,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 16,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 48,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 184,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 22,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      32,
+      33
+    ],
+    "board": [
+      13,
+      36,
+      21,
+      0,
+      10
+    ],
+    "opponent_hole_at_showdown": [
+      4,
+      20
+    ],
+    "net_bb": 100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 36,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 48,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 2,
+        "kind": "raise",
+        "raise_to": 152,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 2,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 23,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      0,
+      47
+    ],
+    "board": [
+      27,
+      22,
+      13
+    ],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -6.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 8,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 20,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 24,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      46,
+      20
+    ],
+    "board": [
+      41,
+      51,
+      22
+    ],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -48.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 28,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 92,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 196,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 25,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      18,
+      27
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -2.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 26,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      44,
+      11
+    ],
+    "board": [
+      41,
+      31,
+      39,
+      21,
+      34
+    ],
+    "opponent_hole_at_showdown": [
+      1,
+      33
+    ],
+    "net_bb": 100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 27,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      26,
+      36
+    ],
+    "board": [
+      45,
+      48,
+      27,
+      28,
+      40
+    ],
+    "opponent_hole_at_showdown": [
+      37,
+      3
+    ],
+    "net_bb": 100.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 4,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 28,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      1,
+      33
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -0.5,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 29,
+    "hero": 0,
+    "button": 0,
+    "hero_hole": [
+      12,
+      42
+    ],
+    "board": [
+      0,
+      31,
+      16,
+      17,
+      40
+    ],
+    "opponent_hole_at_showdown": [
+      48,
+      27
+    ],
+    "net_bb": 100.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      }
+    ]
+  },
+  {
+    "hand": 30,
+    "hero": 1,
+    "button": 0,
+    "hero_hole": [
+      48,
+      1
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -1.0,
+    "actions": [
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 200,
+        "abstract_action": 4
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 31,
+    "hero": 0,
+    "button": 1,
+    "hero_hole": [
+      3,
+      36
+    ],
+    "board": [],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -6.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 12,
+        "abstract_action": 2
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 24,
+        "abstract_action": 2
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  },
+  {
+    "hand": 32,
+    "hero": 1,
+    "button": 1,
+    "hero_hole": [
+      44,
+      8
+    ],
+    "board": [
+      12,
+      1,
+      47
+    ],
+    "opponent_hole_at_showdown": null,
+    "net_bb": -9.0,
+    "actions": [
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 6,
+        "abstract_action": 3
+      },
+      {
+        "player": 0,
+        "street": 0,
+        "kind": "raise",
+        "raise_to": 18,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 0,
+        "kind": "call",
+        "raise_to": null,
+        "abstract_action": 1
+      },
+      {
+        "player": 0,
+        "street": 1,
+        "kind": "raise",
+        "raise_to": 36,
+        "abstract_action": 3
+      },
+      {
+        "player": 1,
+        "street": 1,
+        "kind": "fold",
+        "raise_to": null,
+        "abstract_action": 0
+      }
+    ]
+  }
+]

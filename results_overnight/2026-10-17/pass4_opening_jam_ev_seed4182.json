@@ -1,0 +1,89 @@
+{
+  "scope": "One fixed heads-up no-rake 100BB opening node. Uniform legal opponent holes and boards; synthetic style fold/call probabilities integrated per world. No PPO/CFR continuation. Not real-player profitability evidence.",
+  "spot": {
+    "hole": [
+      "7s",
+      "2h"
+    ],
+    "board": [],
+    "position": "IP",
+    "pot_bb": 1.5,
+    "hero_commit_bb": 0.5,
+    "to_call_bb": 0.5,
+    "hero_stack_bb": 99.5,
+    "opponent_stack_bb": 99,
+    "opponent_action": "none"
+  },
+  "worlds": 8192,
+  "seed": 4182,
+  "fold_ev_bb": 0,
+  "shove_opponent_folds_ev_bb": 1.5,
+  "shove_call_cost_bb": 99.5,
+  "matched_pot_bb": 200.0,
+  "uniform_showdown_equity": 0.343994140625,
+  "models": {
+    "balanced": {
+      "ev_bb": -5.072540145204384,
+      "se_bb": 0.22790840261063333,
+      "normal_95_interval_bb": [
+        -5.519240614321225,
+        -4.625839676087542
+      ],
+      "opponent_call_rate": 0.14316150553922194
+    },
+    "calling_station": {
+      "ev_bb": -29.516051486178988,
+      "se_bb": 0.9743901712142012,
+      "normal_95_interval_bb": [
+        -31.42585622175882,
+        -27.606246750599155
+      ],
+      "opponent_call_rate": 0.9620766328269688
+    },
+    "overfolder": {
+      "ev_bb": -9.348367287703963,
+      "se_bb": 0.3220177469096422,
+      "normal_95_interval_bb": [
+        -9.979522071646862,
+        -8.717212503761065
+      ],
+      "opponent_call_rate": 0.31173710676947786
+    },
+    "maniac": {
+      "ev_bb": -26.490152199150767,
+      "se_bb": 0.8883238748795881,
+      "normal_95_interval_bb": [
+        -28.23126699391476,
+        -24.749037404386776
+      ],
+      "opponent_call_rate": 0.8768939129768842
+    },
+    "tight": {
+      "ev_bb": -0.16719619228757418,
+      "se_bb": 0.08520638348579095,
+      "normal_95_interval_bb": [
+        -0.33420070391972445,
+        -0.00019168065542393697
+      ],
+      "opponent_call_rate": 0.02749710474543296
+    },
+    "random": {
+      "ev_bb": -14.6005859375,
+      "se_bb": 0.5063835836899023,
+      "normal_95_interval_bb": [
+        -15.593097761532208,
+        -13.608074113467792
+      ],
+      "opponent_call_rate": 0.5
+    },
+    "unknown_mixture": {
+      "ev_bb": -14.199148874670945,
+      "se_bb": 0.47846175332593616,
+      "normal_95_interval_bb": [
+        -15.136933911189779,
+        -13.26136383815211
+      ],
+      "opponent_call_rate": 0.470227710476331
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokerai"
+version = "0.3.0"
+description = "Heads-up Texas Hold'em: PPO, range-aware sampled CFR, and opponent adaptation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "torch>=2.2,<3"]
+
+[project.scripts]
+pokerai = "pokerai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pokerai*"]
+
+[tool.setuptools.package-data]
+"pokerai.web" = ["static/*.html", "static/*.js", "static/*.css", "static/*.jpg"]

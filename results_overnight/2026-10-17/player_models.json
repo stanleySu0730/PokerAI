@@ -1,0 +1,195 @@
+{
+  "scope": "Manual style-mixture sensitivity check; deterministic examples, not a playing-strength evaluation.",
+  "seed": 8831,
+  "samples": 32,
+  "range_candidates": [
+    [
+      "Ac",
+      "Ad"
+    ],
+    [
+      "7s",
+      "3c"
+    ]
+  ],
+  "range_spot": {
+    "hole": [
+      "As",
+      "Kh"
+    ],
+    "board": [
+      "Qs",
+      "Jh",
+      "2d"
+    ],
+    "position": "IP",
+    "pot_bb": 8,
+    "to_call_bb": 2,
+    "hero_commit_bb": 0,
+    "hero_stack_bb": 97,
+    "opponent_stack_bb": 95,
+    "opponent_action": "bet",
+    "opponent": "custom",
+    "samples": 32,
+    "depth": 1,
+    "seed": 8831,
+    "mode": "neural"
+  },
+  "continuation_spot": "Seed 7 heads-up deal, button raises pot preflop; actual next-player observation.",
+  "cases": {
+    "calling_station": {
+      "assumptions": {
+        "name": "calling_station",
+        "weights": {
+          "balanced": 0.0,
+          "calling_station": 1.0,
+          "overfolder": 0.0,
+          "maniac": 0.0,
+          "tight": 0.0,
+          "random": 0.0
+        },
+        "confidence": 0.65,
+        "evidence_source": "manual_assumption",
+        "observed_hands": 0
+      },
+      "opponent_continuation_probabilities": [
+        0.039208039598020106,
+        0.9563328953552324,
+        0.0028358129428689783,
+        0.0015315913538640645,
+        9.16607500146205e-05
+      ],
+      "two_candidate_range_probabilities": [
+        0.6243004966295029,
+        0.37569950337049707
+      ],
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0696298340749438,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.28295427956088837,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 5.96875,
+          "se_bb": 4.567258207091201
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.497032959090211,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 16.59375,
+          "se_bb": 7.580995361784837
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1503829272739569,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 23.3125,
+          "se_bb": 10.726948042873897
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 37.53125,
+          "se_bb": 16.554771287122982
+        }
+      ],
+      "equity": 0.6875
+    },
+    "overfolder": {
+      "assumptions": {
+        "name": "overfolder",
+        "weights": {
+          "balanced": 0.0,
+          "calling_station": 0.0,
+          "overfolder": 1.0,
+          "maniac": 0.0,
+          "tight": 0.0,
+          "random": 0.0
+        },
+        "confidence": 0.65,
+        "evidence_source": "manual_assumption",
+        "observed_hands": 0
+      },
+      "opponent_continuation_probabilities": [
+        0.7194740262986851,
+        0.2775438603069846,
+        0.0018934947839858007,
+        0.0010241892683115845,
+        6.442934203289837e-05
+      ],
+      "two_candidate_range_probabilities": [
+        0.635157426888936,
+        0.36484257311106416
+      ],
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07409376871667205,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.277214060473937,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 5.1875,
+          "se_bb": 3.1745070419952475
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.49756314670642954,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 6.4375,
+          "se_bb": 4.303491057532019
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1511290241029614,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 8.3125,
+          "se_bb": 5.480617882961031
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 0.1875,
+          "se_bb": 10.055134050132253
+        }
+      ],
+      "equity": 0.625
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Warm-cache metadata-only microbenchmark on one 32-world flop node; excludes sampling, search, inference, rollouts, transport, and browser rendering. Five repeats of 200 operations; serialization order alternates.",
+  "range_build_ms_per_call": [
+    0.2709820000745822,
+    0.2786200000264216,
+    0.2628249999543186,
+    0.26161000001593493,
+    0.2601400000276044
+  ],
+  "median_range_build_ms": 0.2628249999543186,
+  "without_range_serialize_ms": [
+    0.026646500045899302,
+    0.024968499928945675,
+    0.02585399997769855,
+    0.025473999994574115,
+    0.0259054999332875
+  ],
+  "with_range_serialize_ms": [
+    0.31342300004325807,
+    0.32330550006008707,
+    0.3264609999314416,
+    0.3250155001296662,
+    0.3628279999247752
+  ],
+  "median_without_range_serialize_ms": 0.02585399997769855,
+  "median_with_range_serialize_ms": 0.3250155001296662,
+  "without_range_json_bytes": 2078,
+  "with_range_json_bytes": 32534,
+  "samples": 32,
+  "cells": 169,
+  "unique_combos": 30,
+  "seed": 2026,
+  "range_seed": 2045,
+  "exact_range_replay": true
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "update": 1,
+    "hands": 128,
+    "mean_bb_per_hand": -3.53515625,
+    "loss": 0.11141078849323094,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 157,
+      "flop": 60,
+      "turn": 23,
+      "river": 10
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 98,
+      "big_blind": 59
+    },
+    "preflop_classes_seen_cumulative": 82
+  },
+  {
+    "update": 2,
+    "hands": 256,
+    "mean_bb_per_hand": 0.3359375,
+    "loss": -0.013823896879330277,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 67,
+      "flop": 24,
+      "turn": 14,
+      "river": 7
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 64,
+      "big_blind": 3
+    },
+    "preflop_classes_seen_cumulative": 102
+  },
+  {
+    "update": 3,
+    "hands": 384,
+    "mean_bb_per_hand": -2.1875,
+    "loss": 0.17627333552809432,
+    "opponent": "calling_station",
+    "decisions_by_street": {
+      "preflop": 130,
+      "flop": 96,
+      "turn": 86,
+      "river": 77
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 68,
+      "big_blind": 62
+    },
+    "preflop_classes_seen_cumulative": 128
+  },
+  {
+    "update": 4,
+    "hands": 512,
+    "mean_bb_per_hand": -2.87890625,
+    "loss": -0.012903151684440672,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 120,
+      "flop": 46,
+      "turn": 26,
+      "river": 13
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 81,
+      "big_blind": 39
+    },
+    "preflop_classes_seen_cumulative": 144
+  },
+  {
+    "update": 5,
+    "hands": 640,
+    "mean_bb_per_hand": -4.0390625,
+    "loss": 0.04288732202257961,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 154,
+      "flop": 49,
+      "turn": 14,
+      "river": 5
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 95,
+      "big_blind": 59
+    },
+    "preflop_classes_seen_cumulative": 152
+  },
+  {
+    "update": 6,
+    "hands": 768,
+    "mean_bb_per_hand": 1.36328125,
+    "loss": -0.016859298339113593,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 124,
+      "flop": 57,
+      "turn": 21,
+      "river": 12
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 78,
+      "big_blind": 46
+    },
+    "preflop_classes_seen_cumulative": 154
+  },
+  {
+    "update": 7,
+    "hands": 896,
+    "mean_bb_per_hand": 0.34375,
+    "loss": -0.014664022950455546,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 65,
+      "flop": 21,
+      "turn": 8,
+      "river": 5
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 64,
+      "big_blind": 1
+    },
+    "preflop_classes_seen_cumulative": 158
+  },
+  {
+    "update": 8,
+    "hands": 1024,
+    "mean_bb_per_hand": 0.0078125,
+    "loss": 0.09010365667442481,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 134,
+      "flop": 81,
+      "turn": 49,
+      "river": 27
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 86,
+      "big_blind": 48
+    },
+    "preflop_classes_seen_cumulative": 163
+  },
+  {
+    "update": 9,
+    "hands": 1152,
+    "mean_bb_per_hand": -10.0390625,
+    "loss": 0.23280918722351393,
+    "opponent": "maniac",
+    "decisions_by_street": {
+      "preflop": 176,
+      "flop": 113,
+      "turn": 60,
+      "river": 32
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 101,
+      "big_blind": 75
+    },
+    "preflop_classes_seen_cumulative": 166
+  },
+  {
+    "update": 10,
+    "hands": 1280,
+    "mean_bb_per_hand": -8.2578125,
+    "loss": 0.20704816281795502,
+    "opponent": "maniac",
+    "decisions_by_street": {
+      "preflop": 183,
+      "flop": 100,
+      "turn": 60,
+      "river": 26
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 102,
+      "big_blind": 81
+    },
+    "preflop_classes_seen_cumulative": 166
+  },
+  {
+    "update": 11,
+    "hands": 1408,
+    "mean_bb_per_hand": -2.81640625,
+    "loss": 0.11023383129698534,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 137,
+      "flop": 95,
+      "turn": 75,
+      "river": 61
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 77,
+      "big_blind": 60
+    },
+    "preflop_classes_seen_cumulative": 167
+  },
+  {
+    "update": 12,
+    "hands": 1536,
+    "mean_bb_per_hand": -1.453125,
+    "loss": 0.03517859522253275,
+    "opponent": "calling_station",
+    "decisions_by_street": {
+      "preflop": 129,
+      "flop": 93,
+      "turn": 85,
+      "river": 74
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 68,
+      "big_blind": 61
+    },
+    "preflop_classes_seen_cumulative": 168
+  },
+  {
+    "update": 13,
+    "hands": 1664,
+    "mean_bb_per_hand": -1.66015625,
+    "loss": 0.14015433355234563,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 136,
+      "flop": 68,
+      "turn": 51,
+      "river": 37
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 82,
+      "big_blind": 54
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 14,
+    "hands": 1792,
+    "mean_bb_per_hand": -0.11328125,
+    "loss": 0.16413001095255217,
+    "opponent": "maniac",
+    "decisions_by_street": {
+      "preflop": 175,
+      "flop": 81,
+      "turn": 45,
+      "river": 23
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 98,
+      "big_blind": 77
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 15,
+    "hands": 1920,
+    "mean_bb_per_hand": -1.609375,
+    "loss": 0.032664623111486435,
+    "opponent": "balanced",
+    "decisions_by_street": {
+      "preflop": 104,
+      "flop": 48,
+      "turn": 29,
+      "river": 20
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 75,
+      "big_blind": 29
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 16,
+    "hands": 2048,
+    "mean_bb_per_hand": -1.58984375,
+    "loss": 0.017347096698358655,
+    "opponent": "balanced",
+    "decisions_by_street": {
+      "preflop": 102,
+      "flop": 42,
+      "turn": 29,
+      "river": 16
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 73,
+      "big_blind": 29
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 17,
+    "hands": 2176,
+    "mean_bb_per_hand": -1.89453125,
+    "loss": 0.02291710744611919,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 120,
+      "flop": 39,
+      "turn": 18,
+      "river": 13
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 77,
+      "big_blind": 43
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 18,
+    "hands": 2304,
+    "mean_bb_per_hand": 0.16796875,
+    "loss": 0.008429490262642503,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 113,
+      "flop": 21,
+      "turn": 14,
+      "river": 6
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 78,
+      "big_blind": 35
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 19,
+    "hands": 2432,
+    "mean_bb_per_hand": -0.6328125,
+    "loss": 0.009370192885398865,
+    "opponent": "overfolder",
+    "decisions_by_street": {
+      "preflop": 92,
+      "flop": 40,
+      "turn": 27,
+      "river": 17
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 67,
+      "big_blind": 25
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 20,
+    "hands": 2560,
+    "mean_bb_per_hand": -2.21484375,
+    "loss": 0.10057055903598666,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 164,
+      "flop": 37,
+      "turn": 20,
+      "river": 0
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 100,
+      "big_blind": 64
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 21,
+    "hands": 2688,
+    "mean_bb_per_hand": 1.01171875,
+    "loss": 0.15340695747484764,
+    "opponent": "maniac",
+    "decisions_by_street": {
+      "preflop": 179,
+      "flop": 68,
+      "turn": 22,
+      "river": 10
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 92,
+      "big_blind": 87
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 22,
+    "hands": 2816,
+    "mean_bb_per_hand": -2.47265625,
+    "loss": 0.03620504162972793,
+    "opponent": "calling_station",
+    "decisions_by_street": {
+      "preflop": 125,
+      "flop": 99,
+      "turn": 95,
+      "river": 93
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 64,
+      "big_blind": 61
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 23,
+    "hands": 2944,
+    "mean_bb_per_hand": 0.56640625,
+    "loss": -0.017129248939454556,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 68,
+      "flop": 15,
+      "turn": 2,
+      "river": 0
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 65,
+      "big_blind": 3
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 24,
+    "hands": 3072,
+    "mean_bb_per_hand": 0.625,
+    "loss": -0.023978369077667594,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 69,
+      "flop": 17,
+      "turn": 5,
+      "river": 1
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 65,
+      "big_blind": 4
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 25,
+    "hands": 3200,
+    "mean_bb_per_hand": -2.4609375,
+    "loss": 0.07089954661205411,
+    "opponent": "balanced",
+    "decisions_by_street": {
+      "preflop": 97,
+      "flop": 40,
+      "turn": 23,
+      "river": 12
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 71,
+      "big_blind": 26
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 26,
+    "hands": 3328,
+    "mean_bb_per_hand": -2.75390625,
+    "loss": 0.291776810772717,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 203,
+      "flop": 124,
+      "turn": 90,
+      "river": 61
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 118,
+      "big_blind": 85
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 27,
+    "hands": 3456,
+    "mean_bb_per_hand": 8.16015625,
+    "loss": 0.23649685736745596,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 194,
+      "flop": 126,
+      "turn": 94,
+      "river": 68
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 119,
+      "big_blind": 75
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 28,
+    "hands": 3584,
+    "mean_bb_per_hand": -11.515625,
+    "loss": 0.3440641790628433,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 195,
+      "flop": 136,
+      "turn": 122,
+      "river": 81
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 108,
+      "big_blind": 87
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 29,
+    "hands": 3712,
+    "mean_bb_per_hand": 2.0390625,
+    "loss": 0.31046266853809357,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 186,
+      "flop": 78,
+      "turn": 36,
+      "river": 16
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 119,
+      "big_blind": 67
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 30,
+    "hands": 3840,
+    "mean_bb_per_hand": -0.2578125,
+    "loss": 0.04399004252627492,
+    "opponent": "balanced",
+    "decisions_by_street": {
+      "preflop": 106,
+      "flop": 64,
+      "turn": 35,
+      "river": 16
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 77,
+      "big_blind": 29
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 31,
+    "hands": 3968,
+    "mean_bb_per_hand": -1.40625,
+    "loss": 0.06486144475638866,
+    "opponent": "overfolder",
+    "decisions_by_street": {
+      "preflop": 88,
+      "flop": 37,
+      "turn": 20,
+      "river": 15
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 69,
+      "big_blind": 19
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 32,
+    "hands": 4096,
+    "mean_bb_per_hand": 0.9375,
+    "loss": -0.0025222168769687414,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 70,
+      "flop": 27,
+      "turn": 14,
+      "river": 6
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 65,
+      "big_blind": 5
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 33,
+    "hands": 4224,
+    "mean_bb_per_hand": 14.87890625,
+    "loss": 0.24264452513307333,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 188,
+      "flop": 90,
+      "turn": 40,
+      "river": 16
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 105,
+      "big_blind": 83
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 34,
+    "hands": 4352,
+    "mean_bb_per_hand": 4.28515625,
+    "loss": 0.3533464312553406,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 201,
+      "flop": 150,
+      "turn": 112,
+      "river": 65
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 116,
+      "big_blind": 85
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 35,
+    "hands": 4480,
+    "mean_bb_per_hand": -4.78515625,
+    "loss": 0.2890630327165127,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 188,
+      "flop": 72,
+      "turn": 31,
+      "river": 9
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 113,
+      "big_blind": 75
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 36,
+    "hands": 4608,
+    "mean_bb_per_hand": 1.25,
+    "loss": 0.010993379866704345,
+    "opponent": "tight",
+    "decisions_by_street": {
+      "preflop": 74,
+      "flop": 25,
+      "turn": 7,
+      "river": 2
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 64,
+      "big_blind": 10
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 37,
+    "hands": 4736,
+    "mean_bb_per_hand": -0.78125,
+    "loss": 0.3905094236135483,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 248,
+      "flop": 164,
+      "turn": 108,
+      "river": 67
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 145,
+      "big_blind": 103
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 38,
+    "hands": 4864,
+    "mean_bb_per_hand": -17.140625,
+    "loss": 0.32407720014452934,
+    "opponent": "frozen_selfplay",
+    "decisions_by_street": {
+      "preflop": 248,
+      "flop": 162,
+      "turn": 99,
+      "river": 67
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 141,
+      "big_blind": 107
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 39,
+    "hands": 4992,
+    "mean_bb_per_hand": 4.3828125,
+    "loss": 0.3211694185932477,
+    "opponent": "random",
+    "decisions_by_street": {
+      "preflop": 187,
+      "flop": 67,
+      "turn": 23,
+      "river": 10
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 114,
+      "big_blind": 73
+    },
+    "preflop_classes_seen_cumulative": 169
+  },
+  {
+    "update": 40,
+    "hands": 5120,
+    "mean_bb_per_hand": -0.1328125,
+    "loss": 0.04325294075533748,
+    "opponent": "overfolder",
+    "decisions_by_street": {
+      "preflop": 92,
+      "flop": 33,
+      "turn": 14,
+      "river": 5
+    },
+    "preflop_decisions_by_position": {
+      "small_blind": 68,
+      "big_blind": 24
+    },
+    "preflop_classes_seen_cumulative": 169
+  }
+]

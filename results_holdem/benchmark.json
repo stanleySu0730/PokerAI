@@ -1,0 +1,660 @@
+{
+  "game": "heads_up_no_limit_holdem",
+  "stack_chips": 40,
+  "stack_bb": 20.0,
+  "small_blind": 1,
+  "big_blind": 2,
+  "rake": 0,
+  "seed": 7,
+  "hands_per_session": 80,
+  "sessions": 2,
+  "search_samples": 4,
+  "search_depth": 1,
+  "rows": [
+    {
+      "opponent": "balanced",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": -0.175,
+      "mbb_per_hand": -175.0,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.1062732790233869,
+      "p95_decision_ms": 0.17051999748218802,
+      "diagnostics": []
+    },
+    {
+      "opponent": "balanced",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": -0.115625,
+      "mbb_per_hand": -115.625,
+      "delta_vs_heuristic_bb": 0.059375000000000004,
+      "session_delta_standard_error": 0.040625,
+      "mean_decision_ms": 0.16440602455869782,
+      "p95_decision_ms": 0.2653000032296404,
+      "diagnostics": []
+    },
+    {
+      "opponent": "balanced",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": -0.00625,
+      "mbb_per_hand": -6.25,
+      "delta_vs_heuristic_bb": 0.16874999999999996,
+      "session_delta_standard_error": 0.71875,
+      "mean_decision_ms": 0.29601674585694526,
+      "p95_decision_ms": 0.4796399967744945,
+      "diagnostics": []
+    },
+    {
+      "opponent": "balanced",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": 0.2125,
+      "mbb_per_hand": 212.5,
+      "delta_vs_heuristic_bb": 0.3875,
+      "session_delta_standard_error": 0.13125000000000003,
+      "mean_decision_ms": 12.985930415804129,
+      "p95_decision_ms": 52.49886999081353,
+      "diagnostics": [
+        {
+          "hands": 64,
+          "observed_actions": 128,
+          "confidence": 0.5652877224358036,
+          "posterior": {
+            "balanced": 0.8284128970426119,
+            "calling_station": 0.00036120110711693355,
+            "overfolder": 0.10403535991744853,
+            "maniac": 0.0003548609145364468,
+            "tight": 0.06628506476535381,
+            "random": 0.0005506162529324297
+          },
+          "decisions": 111,
+          "searches": 26,
+          "last_search": {
+            "search_weight": 0.4605534713708612,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.0,
+              0.2695524217154469,
+              0.3472502750469614,
+              0.10090693532637321,
+              0.28229036791121853
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 68,
+          "observed_actions": 156,
+          "confidence": 0.7505792018278483,
+          "posterior": {
+            "balanced": 0.950372475841128,
+            "calling_station": 0.00060233355940209,
+            "overfolder": 0.00705730736427476,
+            "maniac": 0.0020743424813626492,
+            "tight": 0.00040127342259684695,
+            "random": 0.03949226733123582
+          },
+          "decisions": 129,
+          "searches": 41,
+          "last_search": {
+            "search_weight": 0.5036761148330228,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.3215409152810586,
+              0.6784590847189415,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    },
+    {
+      "opponent": "calling_station",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": -1.11875,
+      "mbb_per_hand": -1118.75,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.10908937102906939,
+      "p95_decision_ms": 0.20120000408496708,
+      "diagnostics": []
+    },
+    {
+      "opponent": "calling_station",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": -1.040625,
+      "mbb_per_hand": -1040.625,
+      "delta_vs_heuristic_bb": 0.07812500000000003,
+      "session_delta_standard_error": 0.471875,
+      "mean_decision_ms": 0.15750922784913737,
+      "p95_decision_ms": 0.22964999516261742,
+      "diagnostics": []
+    },
+    {
+      "opponent": "calling_station",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": -3.0125,
+      "mbb_per_hand": -3012.5,
+      "delta_vs_heuristic_bb": -1.89375,
+      "session_delta_standard_error": 0.3,
+      "mean_decision_ms": 0.34135688344234383,
+      "p95_decision_ms": 0.5869599932339036,
+      "diagnostics": []
+    },
+    {
+      "opponent": "calling_station",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": -1.76875,
+      "mbb_per_hand": -1768.75,
+      "delta_vs_heuristic_bb": -0.6499999999999999,
+      "session_delta_standard_error": 0.6249999999999999,
+      "mean_decision_ms": 12.769461557796769,
+      "p95_decision_ms": 58.0130649919738,
+      "diagnostics": [
+        {
+          "hands": 61,
+          "observed_actions": 215,
+          "confidence": 0.8268106834049467,
+          "posterior": {
+            "balanced": 0.0195662497256899,
+            "calling_station": 0.9742715218646051,
+            "overfolder": 0.004972154727200281,
+            "maniac": 0.0003494690893810241,
+            "tight": 0.0003825436897410827,
+            "random": 0.00045806090338266256
+          },
+          "decisions": 190,
+          "searches": 43,
+          "last_search": {
+            "search_weight": 0.4108522739391816,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.0,
+              0.358258399881753,
+              0.37185604913859605,
+              0.09055508477339433,
+              0.17933046620625664
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 67,
+          "observed_actions": 232,
+          "confidence": 0.8951530072524476,
+          "posterior": {
+            "balanced": 0.0003337188778254807,
+            "calling_station": 0.9983311543533648,
+            "overfolder": 0.0003348391385894585,
+            "maniac": 0.0003334866744443105,
+            "tight": 0.00033333333471080183,
+            "random": 0.00033346762106529365
+          },
+          "decisions": 208,
+          "searches": 52,
+          "last_search": {
+            "search_weight": 0.5482855873824163,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.0,
+              0.7699213125037616,
+              0.0,
+              0.0,
+              0.23007868749623844
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    },
+    {
+      "opponent": "overfolder",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": 0.384375,
+      "mbb_per_hand": 384.375,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.11348812892707703,
+      "p95_decision_ms": 0.19225000723963603,
+      "diagnostics": []
+    },
+    {
+      "opponent": "overfolder",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": 0.51875,
+      "mbb_per_hand": 518.75,
+      "delta_vs_heuristic_bb": 0.134375,
+      "session_delta_standard_error": 0.028125,
+      "mean_decision_ms": 0.1724499997452081,
+      "p95_decision_ms": 0.28922500496264547,
+      "diagnostics": []
+    },
+    {
+      "opponent": "overfolder",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": 0.90625,
+      "mbb_per_hand": 906.25,
+      "delta_vs_heuristic_bb": 0.521875,
+      "session_delta_standard_error": 0.03437500000000002,
+      "mean_decision_ms": 0.2825892861437751,
+      "p95_decision_ms": 0.45591500820592046,
+      "diagnostics": []
+    },
+    {
+      "opponent": "overfolder",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": 0.984375,
+      "mbb_per_hand": 984.375,
+      "delta_vs_heuristic_bb": 0.6,
+      "session_delta_standard_error": 0.28125,
+      "mean_decision_ms": 9.444751020203753,
+      "p95_decision_ms": 55.914774999109795,
+      "diagnostics": [
+        {
+          "hands": 71,
+          "observed_actions": 148,
+          "confidence": 0.7469926629284915,
+          "posterior": {
+            "balanced": 0.049974584285348,
+            "calling_station": 0.0003583640062302723,
+            "overfolder": 0.9461706034022067,
+            "maniac": 0.0003529728897087152,
+            "tight": 0.0026362984347066123,
+            "random": 0.0005071769817997012
+          },
+          "decisions": 102,
+          "searches": 20,
+          "last_search": {
+            "search_weight": 0.4772050210282271,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.056133590919472245,
+              0.2846503624324172,
+              0.44114231363138734,
+              0.0,
+              0.21807373301672328
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 64,
+          "observed_actions": 117,
+          "confidence": 0.6942224608305247,
+          "posterior": {
+            "balanced": 0.05528802747853786,
+            "calling_station": 0.0015513445768112284,
+            "overfolder": 0.9336426593324697,
+            "maniac": 0.00038482431379759525,
+            "tight": 0.0005109743190710035,
+            "random": 0.008622169979312444
+          },
+          "decisions": 94,
+          "searches": 18,
+          "last_search": {
+            "search_weight": 0.39936849403890845,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.0,
+              0.3090602817789596,
+              0.15748716793205997,
+              0.09277350851122575,
+              0.44067904177775474
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    },
+    {
+      "opponent": "maniac",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": -0.65625,
+      "mbb_per_hand": -656.25,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.08472980144441386,
+      "p95_decision_ms": 0.13072000656393354,
+      "diagnostics": []
+    },
+    {
+      "opponent": "maniac",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": -0.31875,
+      "mbb_per_hand": -318.75,
+      "delta_vs_heuristic_bb": 0.3375,
+      "session_delta_standard_error": 0.13124999999999998,
+      "mean_decision_ms": 0.14183846150095075,
+      "p95_decision_ms": 0.2407400024821982,
+      "diagnostics": []
+    },
+    {
+      "opponent": "maniac",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": 0.09375,
+      "mbb_per_hand": 93.75,
+      "delta_vs_heuristic_bb": 0.75,
+      "session_delta_standard_error": 0.125,
+      "mean_decision_ms": 0.25597675146414917,
+      "p95_decision_ms": 0.38234000530792384,
+      "diagnostics": []
+    },
+    {
+      "opponent": "maniac",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": 0.590625,
+      "mbb_per_hand": 590.625,
+      "delta_vs_heuristic_bb": 1.2468750000000002,
+      "session_delta_standard_error": 0.05312499999999997,
+      "mean_decision_ms": 19.331152396012147,
+      "p95_decision_ms": 49.46377999731339,
+      "diagnostics": [
+        {
+          "hands": 71,
+          "observed_actions": 133,
+          "confidence": 0.8147608768341917,
+          "posterior": {
+            "balanced": 0.0004132166193129058,
+            "calling_station": 0.0003956598818980576,
+            "overfolder": 0.00037708385798569644,
+            "maniac": 0.9910100248597554,
+            "tight": 0.00033412077496994285,
+            "random": 0.007469894006077976
+          },
+          "decisions": 151,
+          "searches": 94,
+          "last_search": {
+            "search_weight": 0.5142092730470603,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.532470623681354,
+              0.4675293763186461,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 71,
+          "observed_actions": 144,
+          "confidence": 0.7694898021266389,
+          "posterior": {
+            "balanced": 0.0005443849328828389,
+            "calling_station": 0.0006460554667800318,
+            "overfolder": 0.000496596166515872,
+            "maniac": 0.9616478770672048,
+            "tight": 0.0004033847370723776,
+            "random": 0.03626170162954426
+          },
+          "decisions": 162,
+          "searches": 96,
+          "last_search": {
+            "search_weight": 0.5068672635007514,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.1595270021112281,
+              0.8404729978887718,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    },
+    {
+      "opponent": "tight",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": 0.240625,
+      "mbb_per_hand": 240.625,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.0875112431856787,
+      "p95_decision_ms": 0.1278799958527088,
+      "diagnostics": []
+    },
+    {
+      "opponent": "tight",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": 0.3,
+      "mbb_per_hand": 300.0,
+      "delta_vs_heuristic_bb": 0.059375,
+      "session_delta_standard_error": 0.034374999999999996,
+      "mean_decision_ms": 0.13590699295396103,
+      "p95_decision_ms": 0.23079999955371025,
+      "diagnostics": []
+    },
+    {
+      "opponent": "tight",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": 0.46875,
+      "mbb_per_hand": 468.75,
+      "delta_vs_heuristic_bb": 0.22812500000000002,
+      "session_delta_standard_error": 0.128125,
+      "mean_decision_ms": 0.2827166663656387,
+      "p95_decision_ms": 0.5539499972655902,
+      "diagnostics": []
+    },
+    {
+      "opponent": "tight",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": 0.4125,
+      "mbb_per_hand": 412.5,
+      "delta_vs_heuristic_bb": 0.171875,
+      "session_delta_standard_error": 0.090625,
+      "mean_decision_ms": 2.4069503769873735,
+      "p95_decision_ms": 19.228640003711895,
+      "diagnostics": [
+        {
+          "hands": 65,
+          "observed_actions": 106,
+          "confidence": 0.7887728748160269,
+          "posterior": {
+            "balanced": 0.0018618628820875373,
+            "calling_station": 0.00035118539704564404,
+            "overfolder": 0.00317543519441882,
+            "maniac": 0.00034724862499178395,
+            "tight": 0.9938167444100345,
+            "random": 0.00044752349142162514
+          },
+          "decisions": 75,
+          "searches": 4,
+          "last_search": {
+            "search_weight": 0.37451301684153965,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.337181184470741,
+              0.3089538531569202,
+              0.0809469115836508,
+              0.05520720065773215,
+              0.21771085013095592
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 67,
+          "observed_actions": 93,
+          "confidence": 0.7663736548698877,
+          "posterior": {
+            "balanced": 0.001816672070378989,
+            "calling_station": 0.00035111065370245774,
+            "overfolder": 0.003985939645157197,
+            "maniac": 0.0003471619550019668,
+            "tight": 0.9930446508652035,
+            "random": 0.0004544648105558461
+          },
+          "decisions": 58,
+          "searches": 4,
+          "last_search": {
+            "search_weight": 0.47409584185450326,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.2608634618297007,
+              0.25889413029980535,
+              0.15305347719726642,
+              0.13780927428561732,
+              0.18937965638761034
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    },
+    {
+      "opponent": "random",
+      "agent": "heuristic",
+      "hands": 160,
+      "bb_per_hand": 0.315625,
+      "mbb_per_hand": 315.625,
+      "delta_vs_heuristic_bb": 0.0,
+      "session_delta_standard_error": 0.0,
+      "mean_decision_ms": 0.07794790841708094,
+      "p95_decision_ms": 0.1052799882018007,
+      "diagnostics": []
+    },
+    {
+      "opponent": "random",
+      "agent": "cfr_blueprint",
+      "hands": 160,
+      "bb_per_hand": 0.353125,
+      "mbb_per_hand": 353.125,
+      "delta_vs_heuristic_bb": 0.03749999999999998,
+      "session_delta_standard_error": 0.475,
+      "mean_decision_ms": 0.11681259186136432,
+      "p95_decision_ms": 0.1567100000102073,
+      "diagnostics": []
+    },
+    {
+      "opponent": "random",
+      "agent": "ppo",
+      "hands": 160,
+      "bb_per_hand": -0.465625,
+      "mbb_per_hand": -465.625,
+      "delta_vs_heuristic_bb": -0.78125,
+      "session_delta_standard_error": 0.19374999999999995,
+      "mean_decision_ms": 0.2188378489535465,
+      "p95_decision_ms": 0.2575000034994446,
+      "diagnostics": []
+    },
+    {
+      "opponent": "random",
+      "agent": "hybrid",
+      "hands": 160,
+      "bb_per_hand": -0.61875,
+      "mbb_per_hand": -618.75,
+      "delta_vs_heuristic_bb": -0.934375,
+      "session_delta_standard_error": 0.159375,
+      "mean_decision_ms": 11.724424898108868,
+      "p95_decision_ms": 32.479780004359775,
+      "diagnostics": [
+        {
+          "hands": 65,
+          "observed_actions": 111,
+          "confidence": 0.7966197840042084,
+          "posterior": {
+            "balanced": 0.0006202431023077225,
+            "calling_station": 0.00033809334226282337,
+            "overfolder": 0.0005316623287570847,
+            "maniac": 0.004117506483489568,
+            "tight": 0.0003881491802581644,
+            "random": 0.9940043455629246
+          },
+          "decisions": 122,
+          "searches": 56,
+          "last_search": {
+            "search_weight": 0.4910419610903677,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.23739940844534332,
+              0.4848106418463698,
+              0.06582506259421841,
+              0.04947477334041664,
+              0.1624901137736518
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        },
+        {
+          "hands": 66,
+          "observed_actions": 111,
+          "confidence": 0.7934427234327663,
+          "posterior": {
+            "balanced": 0.0005260096815003601,
+            "calling_station": 0.0003932863042554897,
+            "overfolder": 0.00047164014917947184,
+            "maniac": 0.005601949857222373,
+            "tight": 0.0003619542430055901,
+            "random": 0.9926451597648366
+          },
+          "decisions": 123,
+          "searches": 70,
+          "last_search": {
+            "search_weight": 0.5013664195913176,
+            "samples": 4,
+            "depth": 1,
+            "visited_information_sets": 1,
+            "legal_probabilities": [
+              0.40285959604299626,
+              0.15404485412546673,
+              0.2350484812813936,
+              0.07335931573872358,
+              0.13468775281141981
+            ],
+            "gto_or_safety_guarantee": false
+          }
+        }
+      ]
+    }
+  ],
+  "gto_or_exploitability_guarantee": false,
+  "note": "Synthetic opponents, small runs, sampled ranges and truncated search. Results validate execution; use many more independent hands/seeds before performance claims.",
+  "latency_note": "Policy-only decision times include search when used, exclude engine steps and end-of-hand model updates."
+}

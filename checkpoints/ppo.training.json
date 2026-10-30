@@ -1,0 +1,562 @@
+[
+  {
+    "update": 1,
+    "hands": 512,
+    "mean_return_chips": -0.109375,
+    "loss": 0.7760364532470703,
+    "sample_kl": 0.00035689982469193636
+  },
+  {
+    "update": 2,
+    "hands": 1024,
+    "mean_return_chips": -0.10546875,
+    "loss": 0.9227672219276428,
+    "sample_kl": 0.0043796582671348
+  },
+  {
+    "update": 3,
+    "hands": 1536,
+    "mean_return_chips": 0.03125,
+    "loss": 0.9153393030166626,
+    "sample_kl": 0.009550234052585437
+  },
+  {
+    "update": 4,
+    "hands": 2048,
+    "mean_return_chips": -0.107421875,
+    "loss": 0.9350248336791992,
+    "sample_kl": 0.0027968899099505506
+  },
+  {
+    "update": 5,
+    "hands": 2560,
+    "mean_return_chips": 0.154296875,
+    "loss": 1.005541241168976,
+    "sample_kl": -0.000467175806988962
+  },
+  {
+    "update": 6,
+    "hands": 3072,
+    "mean_return_chips": 0.22265625,
+    "loss": 0.8130181849002838,
+    "sample_kl": 0.002298239996889606
+  },
+  {
+    "update": 7,
+    "hands": 3584,
+    "mean_return_chips": -0.123046875,
+    "loss": 0.6877092137932778,
+    "sample_kl": 0.0008985275402665138
+  },
+  {
+    "update": 8,
+    "hands": 4096,
+    "mean_return_chips": -0.029296875,
+    "loss": 0.5130224697291851,
+    "sample_kl": 0.009049444604897872
+  },
+  {
+    "update": 9,
+    "hands": 4608,
+    "mean_return_chips": -0.109375,
+    "loss": 0.6276755973696708,
+    "sample_kl": 0.0014524693659041076
+  },
+  {
+    "update": 10,
+    "hands": 5120,
+    "mean_return_chips": 0.015625,
+    "loss": 0.6772503137588501,
+    "sample_kl": 0.0007054765010252595
+  },
+  {
+    "update": 11,
+    "hands": 5632,
+    "mean_return_chips": -0.052734375,
+    "loss": 0.7126778960227966,
+    "sample_kl": 0.0009753009217092767
+  },
+  {
+    "update": 12,
+    "hands": 6144,
+    "mean_return_chips": -0.080078125,
+    "loss": 0.5074453830718995,
+    "sample_kl": -0.00016572268796153367
+  },
+  {
+    "update": 13,
+    "hands": 6656,
+    "mean_return_chips": -0.04296875,
+    "loss": 0.4448640666902065,
+    "sample_kl": 0.0030004921805812045
+  },
+  {
+    "update": 14,
+    "hands": 7168,
+    "mean_return_chips": -0.02734375,
+    "loss": 0.3709575980901718,
+    "sample_kl": 0.005293361932854168
+  },
+  {
+    "update": 15,
+    "hands": 7680,
+    "mean_return_chips": 0.07421875,
+    "loss": 0.46472609639167783,
+    "sample_kl": -0.0027950845927989577
+  },
+  {
+    "update": 16,
+    "hands": 8192,
+    "mean_return_chips": 0.17578125,
+    "loss": 0.7616744726896286,
+    "sample_kl": 0.0023470414667826844
+  },
+  {
+    "update": 17,
+    "hands": 8704,
+    "mean_return_chips": 0.037109375,
+    "loss": 0.6182053834199905,
+    "sample_kl": 0.003126012826760416
+  },
+  {
+    "update": 18,
+    "hands": 9216,
+    "mean_return_chips": -0.021484375,
+    "loss": 0.4655448764562607,
+    "sample_kl": 0.005894387816442759
+  },
+  {
+    "update": 19,
+    "hands": 9728,
+    "mean_return_chips": 0.33984375,
+    "loss": 0.671127887815237,
+    "sample_kl": 0.008081590530491668
+  },
+  {
+    "update": 20,
+    "hands": 10240,
+    "mean_return_chips": -0.02734375,
+    "loss": 0.5340069070458412,
+    "sample_kl": 0.00401278775452738
+  },
+  {
+    "update": 21,
+    "hands": 10752,
+    "mean_return_chips": 0.02734375,
+    "loss": 0.36477418914437293,
+    "sample_kl": 0.00013263617311167763
+  },
+  {
+    "update": 22,
+    "hands": 11264,
+    "mean_return_chips": 0.41796875,
+    "loss": 0.6180281713604927,
+    "sample_kl": 0.008651138527966395
+  },
+  {
+    "update": 23,
+    "hands": 11776,
+    "mean_return_chips": 0.1171875,
+    "loss": 0.7411982387304306,
+    "sample_kl": -0.0007198731788776059
+  },
+  {
+    "update": 24,
+    "hands": 12288,
+    "mean_return_chips": 0.0703125,
+    "loss": 0.5956770166754722,
+    "sample_kl": 0.004032380837634264
+  },
+  {
+    "update": 25,
+    "hands": 12800,
+    "mean_return_chips": 0.0,
+    "loss": 0.4376938778907061,
+    "sample_kl": 0.0010373129875006271
+  },
+  {
+    "update": 26,
+    "hands": 13312,
+    "mean_return_chips": 0.41015625,
+    "loss": 0.6804119810461998,
+    "sample_kl": 0.002885319652841645
+  },
+  {
+    "update": 27,
+    "hands": 13824,
+    "mean_return_chips": 0.44140625,
+    "loss": 0.633405888825655,
+    "sample_kl": 0.004462523611186953
+  },
+  {
+    "update": 28,
+    "hands": 14336,
+    "mean_return_chips": 0.224609375,
+    "loss": 0.6757330849766732,
+    "sample_kl": 0.000287961544972859
+  },
+  {
+    "update": 29,
+    "hands": 14848,
+    "mean_return_chips": -0.099609375,
+    "loss": 0.4851588375866413,
+    "sample_kl": 0.015070572190938946
+  },
+  {
+    "update": 30,
+    "hands": 15360,
+    "mean_return_chips": -0.0625,
+    "loss": 0.3914333239197731,
+    "sample_kl": 0.00329017570106771
+  },
+  {
+    "update": 31,
+    "hands": 15872,
+    "mean_return_chips": -0.09765625,
+    "loss": 0.40774192959070205,
+    "sample_kl": 0.0017879377996450785
+  },
+  {
+    "update": 32,
+    "hands": 16384,
+    "mean_return_chips": -0.009765625,
+    "loss": 0.3690528362989426,
+    "sample_kl": -0.0009478537405357201
+  },
+  {
+    "update": 33,
+    "hands": 16896,
+    "mean_return_chips": -0.052734375,
+    "loss": 0.39298057556152344,
+    "sample_kl": -0.0011157168403542529
+  },
+  {
+    "update": 34,
+    "hands": 17408,
+    "mean_return_chips": 0.04296875,
+    "loss": 0.4230736155062914,
+    "sample_kl": 0.000715369732893123
+  },
+  {
+    "update": 35,
+    "hands": 17920,
+    "mean_return_chips": -0.056640625,
+    "loss": 0.3592759266495705,
+    "sample_kl": 0.0031705850670050496
+  },
+  {
+    "update": 36,
+    "hands": 18432,
+    "mean_return_chips": 0.33203125,
+    "loss": 0.5556367561221123,
+    "sample_kl": -0.00040845274990033433
+  },
+  {
+    "update": 37,
+    "hands": 18944,
+    "mean_return_chips": 0.029296875,
+    "loss": 0.4035018876194954,
+    "sample_kl": -0.0018981649555257717
+  },
+  {
+    "update": 38,
+    "hands": 19456,
+    "mean_return_chips": -0.06640625,
+    "loss": 0.4735333323478699,
+    "sample_kl": -0.0016910000736913844
+  },
+  {
+    "update": 39,
+    "hands": 19968,
+    "mean_return_chips": 0.205078125,
+    "loss": 0.5377684473991394,
+    "sample_kl": 0.002457092273618855
+  },
+  {
+    "update": 40,
+    "hands": 20480,
+    "mean_return_chips": -0.091796875,
+    "loss": 0.33022827133536337,
+    "sample_kl": 0.002551282387497622
+  },
+  {
+    "update": 41,
+    "hands": 20992,
+    "mean_return_chips": -0.0546875,
+    "loss": 0.389618444442749,
+    "sample_kl": -0.0009109916718159639
+  },
+  {
+    "update": 42,
+    "hands": 21504,
+    "mean_return_chips": -0.138671875,
+    "loss": 0.39631881937384605,
+    "sample_kl": 0.002356765347730061
+  },
+  {
+    "update": 43,
+    "hands": 22016,
+    "mean_return_chips": 0.015625,
+    "loss": 0.3890389360487461,
+    "sample_kl": 0.0016772042902118756
+  },
+  {
+    "update": 44,
+    "hands": 22528,
+    "mean_return_chips": -0.06640625,
+    "loss": 0.4122718393802643,
+    "sample_kl": 0.0030196772298779705
+  },
+  {
+    "update": 45,
+    "hands": 23040,
+    "mean_return_chips": 0.033203125,
+    "loss": 0.32156469821929934,
+    "sample_kl": 0.0020819277886005238
+  },
+  {
+    "update": 46,
+    "hands": 23552,
+    "mean_return_chips": 0.17578125,
+    "loss": 0.46859984993934634,
+    "sample_kl": 0.0013335785046024284
+  },
+  {
+    "update": 47,
+    "hands": 24064,
+    "mean_return_chips": 0.412109375,
+    "loss": 0.6053030982613563,
+    "sample_kl": 0.004369603221039142
+  },
+  {
+    "update": 48,
+    "hands": 24576,
+    "mean_return_chips": -0.0625,
+    "loss": 0.3310373373329639,
+    "sample_kl": 0.0009020780090111203
+  },
+  {
+    "update": 49,
+    "hands": 25088,
+    "mean_return_chips": 0.06640625,
+    "loss": 0.2999230854213238,
+    "sample_kl": -0.0011622798217842956
+  },
+  {
+    "update": 50,
+    "hands": 25600,
+    "mean_return_chips": -0.046875,
+    "loss": 0.2888987146317959,
+    "sample_kl": 0.0012038959124254234
+  },
+  {
+    "update": 51,
+    "hands": 26112,
+    "mean_return_chips": 0.40625,
+    "loss": 0.6641765400767327,
+    "sample_kl": 0.002538533289705924
+  },
+  {
+    "update": 52,
+    "hands": 26624,
+    "mean_return_chips": 0.125,
+    "loss": 0.4353311456739902,
+    "sample_kl": 0.005235323549555915
+  },
+  {
+    "update": 53,
+    "hands": 27136,
+    "mean_return_chips": 0.009765625,
+    "loss": 0.4347414135932922,
+    "sample_kl": 0.002651459939895062
+  },
+  {
+    "update": 54,
+    "hands": 27648,
+    "mean_return_chips": 0.10546875,
+    "loss": 0.3993216011673212,
+    "sample_kl": 0.001191282706420793
+  },
+  {
+    "update": 55,
+    "hands": 28160,
+    "mean_return_chips": -0.03515625,
+    "loss": 0.3999651774764061,
+    "sample_kl": 0.0003907942752789495
+  },
+  {
+    "update": 56,
+    "hands": 28672,
+    "mean_return_chips": 0.048828125,
+    "loss": 0.41283322870731354,
+    "sample_kl": 0.003459288045466735
+  },
+  {
+    "update": 57,
+    "hands": 29184,
+    "mean_return_chips": 0.412109375,
+    "loss": 0.7827299801632762,
+    "sample_kl": 0.0009699582684795871
+  },
+  {
+    "update": 58,
+    "hands": 29696,
+    "mean_return_chips": 0.296875,
+    "loss": 0.6380897983908653,
+    "sample_kl": 0.006770103748742429
+  },
+  {
+    "update": 59,
+    "hands": 30208,
+    "mean_return_chips": -0.150390625,
+    "loss": 0.5206080973148346,
+    "sample_kl": 0.002228262286776328
+  },
+  {
+    "update": 60,
+    "hands": 30720,
+    "mean_return_chips": 0.05078125,
+    "loss": 0.5134579673409462,
+    "sample_kl": 0.004074055605767057
+  },
+  {
+    "update": 61,
+    "hands": 31232,
+    "mean_return_chips": 0.076171875,
+    "loss": 0.4195364758372307,
+    "sample_kl": 0.010253340868144533
+  },
+  {
+    "update": 62,
+    "hands": 31744,
+    "mean_return_chips": -0.01171875,
+    "loss": 0.33043561056256293,
+    "sample_kl": -0.0010534289408056451
+  },
+  {
+    "update": 63,
+    "hands": 32256,
+    "mean_return_chips": 0.509765625,
+    "loss": 0.6878512799739838,
+    "sample_kl": 0.0027276364441114254
+  },
+  {
+    "update": 64,
+    "hands": 32768,
+    "mean_return_chips": 0.333984375,
+    "loss": 0.7166905276477337,
+    "sample_kl": -0.001061373708517621
+  },
+  {
+    "update": 65,
+    "hands": 33280,
+    "mean_return_chips": 0.38671875,
+    "loss": 0.6903186842799187,
+    "sample_kl": 0.010811042154239203
+  },
+  {
+    "update": 66,
+    "hands": 33792,
+    "mean_return_chips": 0.05078125,
+    "loss": 0.4622731745243073,
+    "sample_kl": 0.002403284954478835
+  },
+  {
+    "update": 67,
+    "hands": 34304,
+    "mean_return_chips": 0.064453125,
+    "loss": 0.49658298343420026,
+    "sample_kl": 0.005859500557524555
+  },
+  {
+    "update": 68,
+    "hands": 34816,
+    "mean_return_chips": 0.203125,
+    "loss": 0.41315151900053027,
+    "sample_kl": 0.0040667564844731885
+  },
+  {
+    "update": 69,
+    "hands": 35328,
+    "mean_return_chips": -0.111328125,
+    "loss": 0.4716481029987335,
+    "sample_kl": 0.003883300230258868
+  },
+  {
+    "update": 70,
+    "hands": 35840,
+    "mean_return_chips": 0.2265625,
+    "loss": 0.45452970787882807,
+    "sample_kl": 0.009205142992898629
+  },
+  {
+    "update": 71,
+    "hands": 36352,
+    "mean_return_chips": 0.50390625,
+    "loss": 0.8214354604482651,
+    "sample_kl": 0.00033324382633566075
+  },
+  {
+    "update": 72,
+    "hands": 36864,
+    "mean_return_chips": -0.10546875,
+    "loss": 0.5990132541861385,
+    "sample_kl": 0.006341901357854595
+  },
+  {
+    "update": 73,
+    "hands": 37376,
+    "mean_return_chips": 0.3046875,
+    "loss": 0.5268863886594772,
+    "sample_kl": 0.012325933477330863
+  },
+  {
+    "update": 74,
+    "hands": 37888,
+    "mean_return_chips": 0.185546875,
+    "loss": 0.4309232771396637,
+    "sample_kl": 0.01180121383410615
+  },
+  {
+    "update": 75,
+    "hands": 38400,
+    "mean_return_chips": -0.001953125,
+    "loss": 0.3956894908100367,
+    "sample_kl": 0.0011238386794243382
+  },
+  {
+    "update": 76,
+    "hands": 38912,
+    "mean_return_chips": 0.048828125,
+    "loss": 0.4466354690492153,
+    "sample_kl": 0.0005959619692058382
+  },
+  {
+    "update": 77,
+    "hands": 39424,
+    "mean_return_chips": -0.025390625,
+    "loss": 0.5360626094043255,
+    "sample_kl": 0.001633386045836005
+  },
+  {
+    "update": 78,
+    "hands": 39936,
+    "mean_return_chips": 0.26953125,
+    "loss": 0.5339094623923302,
+    "sample_kl": 0.0022281753350867463
+  },
+  {
+    "update": 79,
+    "hands": 40448,
+    "mean_return_chips": 0.091796875,
+    "loss": 0.4844677298795432,
+    "sample_kl": 0.0008002173310131866
+  },
+  {
+    "update": 80,
+    "hands": 40960,
+    "mean_return_chips": 0.02734375,
+    "loss": 0.6059610920026899,
+    "sample_kl": -0.0018795588858793622
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "hand": 10,
+    "hands": 9,
+    "observed_actions": 15,
+    "confidence": 0.3491991649258964,
+    "posterior": {
+      "balanced": 0.001861803120411172,
+      "calling_station": 0.0003508456301260214,
+      "overfolder": 0.02045636566864412,
+      "maniac": 0.00034682469870690394,
+      "tight": 0.9765602392794003,
+      "random": 0.00042392160271152317
+    },
+    "decisions": 9,
+    "searches": 0,
+    "last_search": {}
+  },
+  {
+    "hand": 20,
+    "hands": 18,
+    "observed_actions": 28,
+    "confidence": 0.5168160315968892,
+    "posterior": {
+      "balanced": 0.0011556677708986732,
+      "calling_station": 0.0003511970592761146,
+      "overfolder": 0.0028946088766438854,
+      "maniac": 0.0003471346717885466,
+      "tight": 0.9948002704351175,
+      "random": 0.0004511211862752229
+    },
+    "decisions": 16,
+    "searches": 0,
+    "last_search": {}
+  },
+  {
+    "hand": 30,
+    "hands": 27,
+    "observed_actions": 37,
+    "confidence": 0.583973123228803,
+    "posterior": {
+      "balanced": 0.0013095799442388435,
+      "calling_station": 0.00035121150290234155,
+      "overfolder": 0.0026248598153281364,
+      "maniac": 0.00034743543132350555,
+      "tight": 0.994911285314494,
+      "random": 0.0004556279917131681
+    },
+    "decisions": 21,
+    "searches": 0,
+    "last_search": {}
+  },
+  {
+    "hand": 32,
+    "hands": 29,
+    "observed_actions": 39,
+    "confidence": 0.5960781347605889,
+    "posterior": {
+      "balanced": 0.0014755937884870492,
+      "calling_station": 0.0003506973300460072,
+      "overfolder": 0.002560595539497406,
+      "maniac": 0.00034683517725606305,
+      "tight": 0.9948154288169945,
+      "random": 0.00045084934771902243
+    },
+    "decisions": 22,
+    "searches": 0,
+    "last_search": {}
+  }
+]

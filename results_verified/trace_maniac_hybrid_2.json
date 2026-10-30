@@ -1,0 +1,422 @@
+[
+  {
+    "hand": 50,
+    "recent_return_chips": 0.28,
+    "hands": 50,
+    "confidence": 0.6173267130436428,
+    "posterior": {
+      "equilibrium": 0.0005260247062912513,
+      "calling_station": 0.0003769259266287885,
+      "overfolder": 0.0004166407978820234,
+      "maniac": 0.99741414562083,
+      "tight": 0.00038937439090085384,
+      "random": 0.0008768885574669285
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.35943192579913413,
+    "frozen_exploitability_chips": 0.05153169132069537,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 2
+  },
+  {
+    "hand": 100,
+    "recent_return_chips": 0.26,
+    "hands": 100,
+    "confidence": 0.7638619414416237,
+    "posterior": {
+      "equilibrium": 0.00016695841810610725,
+      "calling_station": 0.00020781120302767737,
+      "overfolder": 0.0002587798357193748,
+      "maniac": 0.9986207836653497,
+      "tight": 0.00017473473180298741,
+      "random": 0.0005709321459941819
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.5664767063582784,
+    "frozen_exploitability_chips": 0.09347548552724116,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 4
+  },
+  {
+    "hand": 150,
+    "recent_return_chips": 0.14,
+    "hands": 150,
+    "confidence": 0.8260363607824571,
+    "posterior": {
+      "equilibrium": 0.00029448706734546017,
+      "calling_station": 0.0003095505029685621,
+      "overfolder": 0.00031832231634792367,
+      "maniac": 0.9982398337944857,
+      "tight": 0.00028361614798635103,
+      "random": 0.000554190170866
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.6164539483914759,
+    "frozen_exploitability_chips": 0.09788473999469205,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 6
+  },
+  {
+    "hand": 200,
+    "recent_return_chips": 0.22,
+    "hands": 200,
+    "confidence": 0.8635360475880827,
+    "posterior": {
+      "equilibrium": 0.0001669987812952139,
+      "calling_station": 0.00021513265628375928,
+      "overfolder": 0.00027436165509277667,
+      "maniac": 0.9986345078400577,
+      "tight": 0.0001767090489690783,
+      "random": 0.0005322900183013702
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.6758741967768719,
+    "frozen_exploitability_chips": 0.11071641489762005,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 8
+  },
+  {
+    "hand": 250,
+    "recent_return_chips": 0.34,
+    "hands": 250,
+    "confidence": 0.8421406333811765,
+    "posterior": {
+      "equilibrium": 0.0018830017505935656,
+      "calling_station": 0.0012158355123120473,
+      "overfolder": 0.0013273448278539647,
+      "maniac": 0.9831358044708534,
+      "tight": 0.00038584622324816786,
+      "random": 0.012052167215138918
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.33991823713096553,
+    "frozen_exploitability_chips": 0.0764734313230342,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 10
+  },
+  {
+    "hand": 300,
+    "recent_return_chips": 0.22,
+    "hands": 300,
+    "confidence": 0.9020718762356794,
+    "posterior": {
+      "equilibrium": 0.00033439180965781417,
+      "calling_station": 0.00021045439584829997,
+      "overfolder": 0.00025712345412043044,
+      "maniac": 0.998462182944862,
+      "tight": 0.00017644868401650842,
+      "random": 0.0005593987114949622
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7131990430407948,
+    "frozen_exploitability_chips": 0.0826365876299911,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 12
+  },
+  {
+    "hand": 350,
+    "recent_return_chips": -0.04,
+    "hands": 350,
+    "confidence": 0.9084909843413551,
+    "posterior": {
+      "equilibrium": 0.0005749603370475199,
+      "calling_station": 0.0005609211924264214,
+      "overfolder": 0.0005860779879611699,
+      "maniac": 0.9971083185747975,
+      "tight": 0.0006571107914465664,
+      "random": 0.0005126111163207687
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7209089968590922,
+    "frozen_exploitability_chips": 0.10845122248939887,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 14
+  },
+  {
+    "hand": 400,
+    "recent_return_chips": 0.4,
+    "hands": 400,
+    "confidence": 0.9107035226730213,
+    "posterior": {
+      "equilibrium": 0.000734896196713795,
+      "calling_station": 0.0003568281745411324,
+      "overfolder": 0.0012190534935881557,
+      "maniac": 0.9952194765591916,
+      "tight": 0.0011376760623674198,
+      "random": 0.0013320695135977663
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.727897688559646,
+    "frozen_exploitability_chips": 0.1190392027088105,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 16
+  },
+  {
+    "hand": 450,
+    "recent_return_chips": 0.18,
+    "hands": 450,
+    "confidence": 0.685080248024445,
+    "posterior": {
+      "equilibrium": 0.023025195017898136,
+      "calling_station": 0.06736540866797994,
+      "overfolder": 0.0027407660084020386,
+      "maniac": 0.8869146925087604,
+      "tight": 0.007400087443997322,
+      "random": 0.012553850352962045
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7272057876999685,
+    "frozen_exploitability_chips": 0.11258749159112255,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 18
+  },
+  {
+    "hand": 500,
+    "recent_return_chips": 0.36,
+    "hands": 500,
+    "confidence": 0.9368431667790579,
+    "posterior": {
+      "equilibrium": 0.00026286719211398435,
+      "calling_station": 0.00018685312819893127,
+      "overfolder": 0.00021121244150978675,
+      "maniac": 0.9986319751275692,
+      "tight": 0.00017068099213199696,
+      "random": 0.0005364111184761642
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7473580899669717,
+    "frozen_exploitability_chips": 0.10460214829913957,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 20
+  },
+  {
+    "hand": 550,
+    "recent_return_chips": 0.18,
+    "hands": 550,
+    "confidence": 0.9356221056060933,
+    "posterior": {
+      "equilibrium": 0.0004200075458359303,
+      "calling_station": 0.00041127627451534787,
+      "overfolder": 0.0004270043784141387,
+      "maniac": 0.997135021075905,
+      "tight": 0.00042326154590357297,
+      "random": 0.0011834291794259944
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.751388609929159,
+    "frozen_exploitability_chips": 0.09809350445686345,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 22
+  },
+  {
+    "hand": 600,
+    "recent_return_chips": 0.56,
+    "hands": 600,
+    "confidence": 0.9458470455741347,
+    "posterior": {
+      "equilibrium": 0.00024389904154790992,
+      "calling_station": 0.00017959507646121342,
+      "overfolder": 0.00019475967548669107,
+      "maniac": 0.9986469608100412,
+      "tight": 0.00016910444200044013,
+      "random": 0.0005656809544624522
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7541929374283761,
+    "frozen_exploitability_chips": 0.12245585965740924,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 24
+  },
+  {
+    "hand": 650,
+    "recent_return_chips": 0.34,
+    "hands": 650,
+    "confidence": 0.9473052569456868,
+    "posterior": {
+      "equilibrium": 0.0002377145905677474,
+      "calling_station": 0.00017976550337044374,
+      "overfolder": 0.00019620087473657302,
+      "maniac": 0.9981134984958464,
+      "tight": 0.00016910653169259612,
+      "random": 0.0011037140037861621
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7564059474509081,
+    "frozen_exploitability_chips": 0.10409790996560639,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 26
+  },
+  {
+    "hand": 700,
+    "recent_return_chips": 0.1,
+    "hands": 700,
+    "confidence": 0.9391728851850505,
+    "posterior": {
+      "equilibrium": 0.0003780910603065603,
+      "calling_station": 0.000599176506809822,
+      "overfolder": 0.000701342504633541,
+      "maniac": 0.9951605202039914,
+      "tight": 0.0004679179585058556,
+      "random": 0.0026929517657528655
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7559952495435774,
+    "frozen_exploitability_chips": 0.11486517588713521,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 28
+  },
+  {
+    "hand": 750,
+    "recent_return_chips": 0.1,
+    "hands": 750,
+    "confidence": 0.9421623582465871,
+    "posterior": {
+      "equilibrium": 0.0006048082472021937,
+      "calling_station": 0.0005359501013185719,
+      "overfolder": 0.0005920534599415836,
+      "maniac": 0.9953046461899645,
+      "tight": 0.0004465616233630679,
+      "random": 0.002515980378210029
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7625773740181183,
+    "frozen_exploitability_chips": 0.1228912869129882,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 30
+  },
+  {
+    "hand": 800,
+    "recent_return_chips": 0.24,
+    "hands": 800,
+    "confidence": 0.9065550758941286,
+    "posterior": {
+      "equilibrium": 0.0053859180887896535,
+      "calling_station": 0.0025908732578417857,
+      "overfolder": 0.002197998076816388,
+      "maniac": 0.9837737879866401,
+      "tight": 0.000873881457966793,
+      "random": 0.0051775411319451535
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7130624948804908,
+    "frozen_exploitability_chips": 0.11389619117850777,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 32
+  },
+  {
+    "hand": 850,
+    "recent_return_chips": -0.08,
+    "hands": 850,
+    "confidence": 0.9590902572011188,
+    "posterior": {
+      "equilibrium": 0.0002651692242956338,
+      "calling_station": 0.0001914164859919391,
+      "overfolder": 0.0002233435366845916,
+      "maniac": 0.9986074833058454,
+      "tight": 0.00017171971532189476,
+      "random": 0.0005408677318606764
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.7578479538857416,
+    "frozen_exploitability_chips": 0.12209518166806793,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 34
+  },
+  {
+    "hand": 900,
+    "recent_return_chips": 0.14,
+    "hands": 900,
+    "confidence": 0.9598682302668924,
+    "posterior": {
+      "equilibrium": 0.0001669239844764785,
+      "calling_station": 0.00020758529296385924,
+      "overfolder": 0.0002584684228639479,
+      "maniac": 0.9983348125861078,
+      "tight": 0.00017471340642746339,
+      "random": 0.0008574963071604173
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.765237976557456,
+    "frozen_exploitability_chips": 0.1216446803645887,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 36
+  },
+  {
+    "hand": 950,
+    "recent_return_chips": 0.34,
+    "hands": 950,
+    "confidence": 0.9605340996950674,
+    "posterior": {
+      "equilibrium": 0.0002600457705042701,
+      "calling_station": 0.00028218831303063825,
+      "overfolder": 0.0003126744665708386,
+      "maniac": 0.9981406135880905,
+      "tight": 0.0002821309163350402,
+      "random": 0.0007223469454685632
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.6841516068840718,
+    "frozen_exploitability_chips": 0.10977863411663327,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 38
+  },
+  {
+    "hand": 1000,
+    "recent_return_chips": 0.18,
+    "hands": 1000,
+    "confidence": 0.9598214510210459,
+    "posterior": {
+      "equilibrium": 0.00039808001055064574,
+      "calling_station": 0.000436414372173572,
+      "overfolder": 0.0004884140170420253,
+      "maniac": 0.997642839801506,
+      "tight": 0.0005022701150753607,
+      "random": 0.000531981683652244
+    },
+    "shift_flags": 1,
+    "last_shift_hand": 20,
+    "exploitation_weight": 0.751178228155287,
+    "frozen_exploitability_chips": 0.12151414469552971,
+    "baseline_exploitability_chips": 0.0026140885178269242,
+    "frozen_policy_risk_budget_chips": 0.15,
+    "refresh_count": 40
+  }
+]

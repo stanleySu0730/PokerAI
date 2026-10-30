@@ -1,0 +1,9 @@
+{
+  "case_count": 90,
+  "all_action_frequencies_evs_and_standard_errors_identical": true,
+  "before_violations": 0,
+  "after_violations": 0,
+  "before_review_findings": 0,
+  "after_review_findings": 0,
+  "scope": "Seed 7, 4 worlds per node, 100BB/player; UI-only edit history does not alter poker inference. Not evidence of strategic strength or speed."
+}

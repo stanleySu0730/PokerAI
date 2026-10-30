@@ -1,0 +1,489 @@
+{
+  "python": "3.11.13",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "repeats": 3,
+  "scope": "Nine uncached full-result requests per repeat; model loading excluded. Three spots across three policy tabs. Samples=8, depth=1, seed=7.",
+  "rollout_value_reuse_enabled": true,
+  "batch_ms": [
+    390.567700000247,
+    258.0524999939371,
+    242.05220001749694
+  ],
+  "median_batch_ms": 258.0524999939371,
+  "value_cache_hits_per_batch": [
+    6,
+    6,
+    6
+  ],
+  "clone_2000_ms": [
+    9.075199981452897,
+    6.715199997415766,
+    7.921799988253042
+  ],
+  "median_clone_2000_ms": 7.921799988253042,
+  "signatures": {
+    "preflop/adaptive": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.04107111319345222,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.1915090356298367,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.625,
+          "se_bb": 16.56959080018919
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5702110455750807,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 19.625,
+          "se_bb": 22.90776342203664
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.19720880560163032,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 22.625,
+          "se_bb": 23.633690767328623
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 26.125,
+          "se_bb": 16.230414020773292
+        }
+      ],
+      "equity": 0.625,
+      "pot_odds": 0.25,
+      "spr": 66.0
+    },
+    "preflop/neural": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.06171124979206244,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.24645251747223365,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.625,
+          "se_bb": 16.56959080018919
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5282769666228879,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 19.625,
+          "se_bb": 22.90776342203664
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16355926611281596,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 22.625,
+          "se_bb": 23.633690767328623
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 26.125,
+          "se_bb": 16.230414020773292
+        }
+      ],
+      "equity": 0.625,
+      "pot_odds": 0.25,
+      "spr": 66.0
+    },
+    "preflop/blueprint": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.015844280301252536,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.12435589309457447,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.625,
+          "se_bb": 16.56959080018919
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6170782428810198,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 19.625,
+          "se_bb": 22.90776342203664
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.24272158372315314,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 22.625,
+          "se_bb": 23.633690767328623
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 26.125,
+          "se_bb": 16.230414020773292
+        }
+      ],
+      "equity": 0.625,
+      "pot_odds": 0.25,
+      "spr": 66.0
+    },
+    "flop/adaptive": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.3400361254056779,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2394733125143711,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 37.375,
+          "se_bb": 24.720536214133492
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2906460518719095,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12984451020804139,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "equity": 0.75,
+      "pot_odds": 0.2,
+      "spr": 11.875
+    },
+    "flop/neural": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07156626248418024,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2794469341175611,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 37.375,
+          "se_bb": 24.720536214133492
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4946738212680788,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1543129821301798,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "equity": 0.75,
+      "pot_odds": 0.2,
+      "spr": 11.875
+    },
+    "flop/blueprint": {
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.7684963586810833,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.22869607909901568,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 37.375,
+          "se_bb": 24.720536214133492
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.001821833682776431,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0009857285371243634,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 55.5,
+          "se_bb": 17.953312467938293
+        }
+      ],
+      "equity": 0.75,
+      "pot_odds": 0.2,
+      "spr": 11.875
+    },
+    "river/adaptive": {
+      "actions": [
+        {
+          "id": 1,
+          "label": "Check",
+          "frequency": 0.39852387249856164,
+          "amount_bb": 0.0,
+          "raise_to_bb": null,
+          "ev_bb": 10.0,
+          "se_bb": 3.7796447300922718
+        },
+        {
+          "id": 2,
+          "label": "Bet 50% pot",
+          "frequency": 0.43956254399806016,
+          "amount_bb": 10.0,
+          "raise_to_bb": 10.0,
+          "ev_bb": 7.5,
+          "se_bb": 14.110533046527436
+        },
+        {
+          "id": 3,
+          "label": "Bet pot",
+          "frequency": 0.1619135835033782,
+          "amount_bb": 20.0,
+          "raise_to_bb": 20.0,
+          "ev_bb": 16.25,
+          "se_bb": 15.111194998600018
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 90.0,
+          "raise_to_bb": 90.0,
+          "ev_bb": 3.75,
+          "se_bb": 23.217719526258385
+        }
+      ],
+      "equity": 0.5,
+      "pot_odds": 0.0,
+      "spr": 4.5
+    },
+    "river/neural": {
+      "actions": [
+        {
+          "id": 1,
+          "label": "Check",
+          "frequency": 0.18203687044151592,
+          "amount_bb": 0.0,
+          "raise_to_bb": null,
+          "ev_bb": 10.0,
+          "se_bb": 3.7796447300922718
+        },
+        {
+          "id": 2,
+          "label": "Bet 50% pot",
+          "frequency": 0.693392863131121,
+          "amount_bb": 10.0,
+          "raise_to_bb": 10.0,
+          "ev_bb": 7.5,
+          "se_bb": 14.110533046527436
+        },
+        {
+          "id": 3,
+          "label": "Bet pot",
+          "frequency": 0.12457026642736309,
+          "amount_bb": 20.0,
+          "raise_to_bb": 20.0,
+          "ev_bb": 16.25,
+          "se_bb": 15.111194998600018
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 90.0,
+          "raise_to_bb": 90.0,
+          "ev_bb": 3.75,
+          "se_bb": 23.217719526258385
+        }
+      ],
+      "equity": 0.5,
+      "pot_odds": 0.0,
+      "spr": 4.5
+    },
+    "river/blueprint": {
+      "actions": [
+        {
+          "id": 1,
+          "label": "Check",
+          "frequency": 0.7599796008159673,
+          "amount_bb": 0.0,
+          "raise_to_bb": null,
+          "ev_bb": 10.0,
+          "se_bb": 3.7796447300922718
+        },
+        {
+          "id": 2,
+          "label": "Bet 50% pot",
+          "frequency": 0.15601011789618643,
+          "amount_bb": 10.0,
+          "raise_to_bb": 10.0,
+          "ev_bb": 7.5,
+          "se_bb": 14.110533046527436
+        },
+        {
+          "id": 3,
+          "label": "Bet pot",
+          "frequency": 0.08401028128784624,
+          "amount_bb": 20.0,
+          "raise_to_bb": 20.0,
+          "ev_bb": 16.25,
+          "se_bb": 15.111194998600018
+        }
+      ],
+      "other_actions": [
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 90.0,
+          "raise_to_bb": 90.0,
+          "ev_bb": 3.75,
+          "se_bb": 23.217719526258385
+        }
+      ],
+      "equity": 0.5,
+      "pot_odds": 0.0,
+      "spr": 4.5
+    }
+  },
+  "branch_copy": "mutable-container copies",
+  "seeded_parity": true,
+  "batch_speedup": 0.6501572354311346,
+  "clone_speedup": 0.9080890723875029
+}

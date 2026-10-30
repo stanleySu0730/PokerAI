@@ -1,0 +1,10 @@
+{
+  "analysis_value_parity_cases": 90,
+  "before_review_findings": 3,
+  "after_review_findings": 0,
+  "before_no_fold_violations": 0,
+  "after_no_fold_violations": 0,
+  "72o_baseline_shove_before": 0.29364777264915887,
+  "72o_baseline_shove_after": 0.0,
+  "scope": "Same seed=7 and samples=4 for all 90 cases. All per-action EV/SE values match exactly; frequency changes are intentional."
+}

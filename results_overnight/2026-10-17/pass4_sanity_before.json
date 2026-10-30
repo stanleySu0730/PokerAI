@@ -1,0 +1,5424 @@
+{
+  "scope": "100BB/player heads-up cash-game sanity cases, three policy tabs and three opponent assumptions; not an equilibrium or strength test.",
+  "samples": 4,
+  "seed": 7,
+  "case_count": 90,
+  "violation_count": 0,
+  "violations": [],
+  "review_findings": [
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "all_in_frequency": 0.29364777264915887,
+      "reason": "Deep weak-hand open jams need strategic review; this threshold is a diagnostic, not a proof of incorrect play."
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "all_in_frequency": 0.29364777264915887,
+      "reason": "Deep weak-hand open jams need strategic review; this threshold is a diagnostic, not a proof of incorrect play."
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "all_in_frequency": 0.29364777264915887,
+      "reason": "Deep weak-hand open jams need strategic review; this threshold is a diagnostic, not a proof of incorrect play."
+    }
+  ],
+  "rows": [
+    {
+      "case": "AA unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.39977045614965373,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 29.5,
+          "se_bb": 23.787251487579084
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.44030821542349,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1599213284268563,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2492612553457685,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 29.5,
+          "se_bb": 23.787251487579084
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5786222143303617,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17211653032386992,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859863955434108,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 29.5,
+          "se_bb": 23.787251487579084
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2691057321212803,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490787233530888,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.40106314970696383,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 38.5,
+          "se_bb": 21.322914122292634
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.44234604861546956,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 51.5,
+          "se_bb": 19.4164878389476
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15659080167756645,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 64.5,
+          "se_bb": 19.79898987322333
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 100.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2515987756211299,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 38.5,
+          "se_bb": 21.322914122292634
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5822181136465536,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 51.5,
+          "se_bb": 19.4164878389476
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16618311073231648,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 64.5,
+          "se_bb": 19.79898987322333
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 100.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859863955434108,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 38.5,
+          "se_bb": 21.322914122292634
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2691057321212803,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 51.5,
+          "se_bb": 19.4164878389476
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490787233530888,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 64.5,
+          "se_bb": 19.79898987322333
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 100.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3985551175727786,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4441238256767322,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15732105675048916,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.24706362348929548,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5854544180740511,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1674819584366534,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859863955434108,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2691057321212803,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490787233530888,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4174866591606032,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.41736767672541764,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16514566411397918,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 25.75,
+          "se_bb": 47.828469555276385
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2541531944102905,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5546044941288821,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.19124231146082718,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 25.75,
+          "se_bb": 47.828469555276385
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6203182831634262,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.24678999519953565,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13289172163703813,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 25.75,
+          "se_bb": 47.828469555276385
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4191115048796697,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -11.5,
+          "se_bb": 29.79932885150268
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4193162379543253,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 35.26565846069894
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16157225716600496,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 14.5,
+          "se_bb": 41.13392760240627
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2570864791596914,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -11.5,
+          "se_bb": 29.79932885150268
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5580647349817703,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 35.26565846069894
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.18484878585853828,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 14.5,
+          "se_bb": 41.13392760240627
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6203182831634262,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -11.5,
+          "se_bb": 29.79932885150268
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.24678999519953565,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 35.26565846069894
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13289172163703813,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 14.5,
+          "se_bb": 41.13392760240627
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4164390805689371,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.42114027514006985,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16242064429099295,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.252262044831816,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5613692149737172,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.18636874019446686,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "KK unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6203182831634262,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.24678999519953565,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13289172163703813,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.41856549915278723,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.42640030257117517,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1550341982760377,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.23043514542769494,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5874640050366873,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.18210084953561773,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6533168630339845,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2253409048037499,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12134223216226563,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.42005718645528994,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -17.5,
+          "se_bb": 28.77498913987632
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.428397417338857,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -10.5,
+          "se_bb": 34.69389955981695
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15154539620585314,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -3.5,
+          "se_bb": 41.8568990729127
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 0.5,
+          "se_bb": 57.735026918962575
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.23312229344342614,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -17.5,
+          "se_bb": 28.77498913987632
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5909928535523404,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -10.5,
+          "se_bb": 34.69389955981695
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17588485300423332,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -3.5,
+          "se_bb": 41.8568990729127
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 0.5,
+          "se_bb": 57.735026918962575
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6533168630339845,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -17.5,
+          "se_bb": 28.77498913987632
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2253409048037499,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -10.5,
+          "se_bb": 34.69389955981695
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12134223216226563,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -3.5,
+          "se_bb": 41.8568990729127
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 0.5,
+          "se_bb": 57.735026918962575
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.41763322634591726,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4299922400628432,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1523745335912396,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.22875574360176595,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5938837870290488,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17736046936918537,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "QQ unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.6533168630339845,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.25,
+          "se_bb": 25.42103787548153
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2253409048037499,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.12134223216226563,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4932918766272993,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.36751992552497925,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1391881978477215,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2554960076564852,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5507338144946677,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.19377017784884698,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.8100371490179789,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.12347251649876459,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.06649033448325649,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4948953429335224,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.36974971927384775,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13535493779262986,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2583032988107629,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5546075398655818,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1870891613236553,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.8100371490179789,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.12347251649876459,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.06649033448325649,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.4922214801739982,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.37141124984527174,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.13636726998073007,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2536220394642515,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5575240201230315,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.18885394041271703,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK suited unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.8100371490179789,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.12347251649876459,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.06649033448325649,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.20186335313608783,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.593609191114343,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.2045274557495693,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.26266169058789146,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5630217456786327,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17431656373347576,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.12635794377401993,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.25,
+          "se_bb": 24.76346435106903
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6270128095886177,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 27.75,
+          "se_bb": 24.27404306387106
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.24662924663736224,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 28.75,
+          "se_bb": 23.976985493037557
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 75.75,
+          "se_bb": 24.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2033334513155196,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5956969263025157,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.2009696223819648,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2653155420739116,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5661871237102828,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16849733421580554,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.12635794377401993,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 34.5,
+          "se_bb": 23.46628787573072
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6270128095886177,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 43.5,
+          "se_bb": 25.053276565484737
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.24662924663736224,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 52.5,
+          "se_bb": 29.257477676655586
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 50.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.20061699649793174,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5975590369448144,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.20182396655725388,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2604117478378221,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5695884719110547,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16999978025112308,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AK offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.12635794377401993,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": 26.75,
+          "se_bb": 24.587852691928997
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.6270128095886177,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.24662924663736224,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "unopened_premium_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.1422997750984717,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.1422997750984717,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.1707176435229662,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5211419938096442,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1658405875689179,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.09468019251081071,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.09468019251081071,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.24074200007850863,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4975779633586384,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1669998440520423,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.20050149023971778,
+      "all_in_frequency": 0.29364777264915887,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.20050149023971778,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.08513231430063989,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.75,
+          "se_bb": 25.263197870947902
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.42071842281048355,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -22.25,
+          "se_bb": 25.772643765564034
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.29364777264915887,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -24.25,
+          "se_bb": 47.91550723234946
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -21.25,
+          "se_bb": 26.138652732431844
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.13992413188760694,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.13992413188760694,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.17257919690617227,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -25.5,
+          "se_bb": 25.4296414970142
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5247749318848309,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -26.5,
+          "se_bb": 27.294688127912362
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16272173932138995,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -27.5,
+          "se_bb": 30.331501776206203
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -49.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.09036083481303428,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.09036083481303428,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2441266519079346,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -25.5,
+          "se_bb": 25.4296414970142
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5032690005805418,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -26.5,
+          "se_bb": 27.294688127912362
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16224351269848927,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -27.5,
+          "se_bb": 30.331501776206203
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -49.5,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.20050149023971778,
+      "all_in_frequency": 0.29364777264915887,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.20050149023971778,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.08513231430063989,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -25.5,
+          "se_bb": 25.4296414970142
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.42071842281048355,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": -26.5,
+          "se_bb": 27.294688127912362
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.29364777264915887,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": -49.5,
+          "se_bb": 50.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": -27.5,
+          "se_bb": 30.331501776206203
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.14330730224992236,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.14330730224992236,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.1694542617948145,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.5,
+          "se_bb": 25.334429800832964
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5244000121898273,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16283842376543595,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.09651205975365355,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.09651205975365355,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.23844494283134854,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.5,
+          "se_bb": 25.334429800832964
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5026351291828075,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16240786823219042,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "72 offsuit unopened",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.20050149023971778,
+      "all_in_frequency": 0.29364777264915887,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.20050149023971778,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.08513231430063989,
+          "amount_bb": 0.5,
+          "raise_to_bb": null,
+          "ev_bb": -23.5,
+          "se_bb": 25.334429800832964
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.42071842281048355,
+          "amount_bb": 1.5,
+          "raise_to_bb": 2.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.29364777264915887,
+          "amount_bb": 99.5,
+          "raise_to_bb": 100.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 2.5,
+          "raise_to_bb": 3.0,
+          "ev_bb": 1.5,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.3862324572719386,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 54.75,
+          "se_bb": 26.765571791638102
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.4057450103607912,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 58.5,
+          "se_bb": 24.56793302932368
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.2080225323672703,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 62.25,
+          "se_bb": 22.44762422469989
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 76.75,
+          "se_bb": 24.25
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2927109822652308,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 54.75,
+          "se_bb": 26.765571791638102
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5261890456445386,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 58.5,
+          "se_bb": 24.56793302932368
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1810999720902306,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 62.25,
+          "se_bb": 22.44762422469989
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 76.75,
+          "se_bb": 24.25
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859862391729714,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 54.75,
+          "se_bb": 26.765571791638102
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.26910577406920655,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 58.5,
+          "se_bb": 24.56793302932368
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490798675782215,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 62.25,
+          "se_bb": 22.44762422469989
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 76.75,
+          "se_bb": 24.25
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.4930436680970759,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.21304474993922085,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": -14.25,
+          "se_bb": 28.575557737339093
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.29391158196370326,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 13.0,
+          "se_bb": 30.59411708155671
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.4930436680970759,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 19.0,
+          "se_bb": 25.45584412271571
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2949610753522847,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": -14.25,
+          "se_bb": 28.575557737339093
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5299593914090988,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 13.0,
+          "se_bb": 30.59411708155671
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.17507953323861636,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 19.0,
+          "se_bb": 25.45584412271571
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859862391729714,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": -14.25,
+          "se_bb": 28.575557737339093
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.26910577406920655,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 13.0,
+          "se_bb": 30.59411708155671
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490798675782215,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 19.0,
+          "se_bb": 25.45584412271571
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.5134848448578582,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2113290115048045,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 29.0,
+          "se_bb": 24.01041440708594
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2751861436373374,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 4.75,
+          "se_bb": 0.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.5134848448578582,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 4.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 5.5,
+          "se_bb": 1.5
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2903434390266135,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 29.0,
+          "se_bb": 24.01041440708594
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.532814413842215,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 4.75,
+          "se_bb": 0.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1768421471311715,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 5.5,
+          "se_bb": 1.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 4.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing raise",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5859862391729714,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 29.0,
+          "se_bb": 24.01041440708594
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.26910577406920655,
+          "amount_bb": 5.0,
+          "raise_to_bb": 6.0,
+          "ev_bb": 4.75,
+          "se_bb": 0.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14490798675782215,
+          "amount_bb": 8.0,
+          "raise_to_bb": 9.0,
+          "ev_bb": 5.5,
+          "se_bb": 1.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": 100.0,
+          "ev_bb": 4.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 51.0,
+          "se_bb": 50.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA facing shove",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 1.0,
+          "amount_bb": 99.0,
+          "raise_to_bb": null,
+          "ev_bb": 101.0,
+          "se_bb": 0.0
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "preflop_aa_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.33799277593067817,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.47147666183701376,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.19053056223230808,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.247692569282908,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5874967160156817,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16481071470141034,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5330980131085811,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.30348313365583335,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16341885323558555,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.4923558098991629,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.1880671664440526,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.31957702365678453,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 11.75,
+          "se_bb": 1.25
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.4923558098991629,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 15.5,
+          "se_bb": 2.5
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.24987453349519528,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5904482677872218,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 11.75,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1596771987175829,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 15.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5330980131085811,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.30348313365583335,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 11.75,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16341885323558555,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 15.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.18657881986134583,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.3275914638729872,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.485829716265667,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2458559972972723,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5931123536708275,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16103164903190018,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "Royal flush facing bet",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.0,
+      "all_in_frequency": 0.0,
+      "expectation": "no_fold",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.5330980131085811,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 8.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.30348313365583335,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.16341885323558555,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [
+          "made_royal_flush_no_fold"
+        ],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "unknown",
+      "mode": "adaptive",
+      "fold_frequency": 0.14805148769107118,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.14805148769107118,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.41291322820631665,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 53.0,
+          "se_bb": 19.578900207451216
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.275501439049811,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.1635338450528012,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "unknown",
+      "mode": "neural",
+      "fold_frequency": 0.07472616086126488,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07472616086126488,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.254060018152929,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 53.0,
+          "se_bb": 19.578900207451216
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5199448527672724,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.15126896821853372,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "unknown",
+      "mode": "blueprint",
+      "fold_frequency": 0.27687435115805226,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.27687435115805226,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.688213998545262,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 53.0,
+          "se_bb": 19.578900207451216
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.022689477592902012,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.012222172703783707,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "calling_station",
+      "mode": "adaptive",
+      "fold_frequency": 0.0762422448216425,
+      "all_in_frequency": 0.43453033413884384,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.0762422448216425,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2189930829625235,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 20.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.2702343380769901,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 34.25,
+          "se_bb": 8.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.43453033413884384,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 49.25,
+          "se_bb": 13.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "calling_station",
+      "mode": "neural",
+      "fold_frequency": 0.07136448818347732,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07136448818347732,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.25706638150611133,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 20.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.524510595787719,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 34.25,
+          "se_bb": 8.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14705853452269246,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 49.25,
+          "se_bb": 13.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "calling_station",
+      "mode": "blueprint",
+      "fold_frequency": 0.27687435115805226,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.27687435115805226,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.688213998545262,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 20.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.022689477592902012,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 34.25,
+          "se_bb": 8.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.012222172703783707,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 49.25,
+          "se_bb": 13.75
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 79.25,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "overfolder",
+      "mode": "adaptive",
+      "fold_frequency": 0.07799358393061738,
+      "all_in_frequency": 0.4762768101080586,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07799358393061738,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.22267190730279018,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 13.0,
+          "se_bb": 3.5355339059327378
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.22305769865853387,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.4762768101080586,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.0,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "overfolder",
+      "mode": "neural",
+      "fold_frequency": 0.07609783928932472,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.07609783928932472,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.2514463686518964,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 13.0,
+          "se_bb": 3.5355339059327378
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.5250200514771828,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.14743574058159592,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    },
+    {
+      "case": "AA on dangerous flop",
+      "opponent": "overfolder",
+      "mode": "blueprint",
+      "fold_frequency": 0.27687435115805226,
+      "all_in_frequency": 0.0,
+      "expectation": "review",
+      "actions": [
+        {
+          "id": 0,
+          "label": "Fold",
+          "frequency": 0.27687435115805226,
+          "amount_bb": 0,
+          "raise_to_bb": null,
+          "ev_bb": 0.0,
+          "se_bb": 0.0
+        },
+        {
+          "id": 1,
+          "label": "Call",
+          "frequency": 0.688213998545262,
+          "amount_bb": 2.0,
+          "raise_to_bb": null,
+          "ev_bb": 13.0,
+          "se_bb": 3.5355339059327378
+        },
+        {
+          "id": 2,
+          "label": "Raise 50% pot",
+          "frequency": 0.022689477592902012,
+          "amount_bb": 7.0,
+          "raise_to_bb": 7.0,
+          "ev_bb": 9.25,
+          "se_bb": 1.25
+        },
+        {
+          "id": 3,
+          "label": "Raise pot",
+          "frequency": 0.012222172703783707,
+          "amount_bb": 12.0,
+          "raise_to_bb": 12.0,
+          "ev_bb": 10.5,
+          "se_bb": 2.5
+        },
+        {
+          "id": 4,
+          "label": "All-in",
+          "frequency": 0.0,
+          "amount_bb": 97.0,
+          "raise_to_bb": 97.0,
+          "ev_bb": 31.75,
+          "se_bb": 23.75
+        }
+      ],
+      "poker_sanity": {
+        "rules": [],
+        "source": "explicit_cash_game_rules",
+        "version": 1,
+        "checkpoint_training_version": 0
+      }
+    }
+  ]
+}

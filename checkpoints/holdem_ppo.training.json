@@ -1,0 +1,142 @@
+[
+  {
+    "update": 1,
+    "hands": 64,
+    "mean_bb_per_hand": 0.75,
+    "loss": 0.053374758921563625,
+    "opponent": "frozen_selfplay"
+  },
+  {
+    "update": 2,
+    "hands": 128,
+    "mean_bb_per_hand": 0.390625,
+    "loss": 0.07463089749217033,
+    "opponent": "frozen_selfplay"
+  },
+  {
+    "update": 3,
+    "hands": 192,
+    "mean_bb_per_hand": -1.296875,
+    "loss": 0.1459266096353531,
+    "opponent": "random"
+  },
+  {
+    "update": 4,
+    "hands": 256,
+    "mean_bb_per_hand": 0.0546875,
+    "loss": 0.11184295825660229,
+    "opponent": "random"
+  },
+  {
+    "update": 5,
+    "hands": 320,
+    "mean_bb_per_hand": -0.484375,
+    "loss": 0.202207847032696,
+    "opponent": "calling_station"
+  },
+  {
+    "update": 6,
+    "hands": 384,
+    "mean_bb_per_hand": -0.0546875,
+    "loss": 0.06740112602710724,
+    "opponent": "balanced"
+  },
+  {
+    "update": 7,
+    "hands": 448,
+    "mean_bb_per_hand": -1.5546875,
+    "loss": 0.12069940753281116,
+    "opponent": "frozen_selfplay"
+  },
+  {
+    "update": 8,
+    "hands": 512,
+    "mean_bb_per_hand": 0.71875,
+    "loss": 0.11268175020813942,
+    "opponent": "overfolder"
+  },
+  {
+    "update": 9,
+    "hands": 576,
+    "mean_bb_per_hand": -0.15625,
+    "loss": 0.13374332711100578,
+    "opponent": "frozen_selfplay"
+  },
+  {
+    "update": 10,
+    "hands": 640,
+    "mean_bb_per_hand": -0.390625,
+    "loss": 0.14385323971509933,
+    "opponent": "frozen_selfplay"
+  },
+  {
+    "update": 11,
+    "hands": 704,
+    "mean_bb_per_hand": 1.234375,
+    "loss": 0.24636566662229598,
+    "opponent": "calling_station"
+  },
+  {
+    "update": 12,
+    "hands": 768,
+    "mean_bb_per_hand": -0.078125,
+    "loss": 0.26760538155213,
+    "opponent": "calling_station"
+  },
+  {
+    "update": 13,
+    "hands": 832,
+    "mean_bb_per_hand": 0.3359375,
+    "loss": 0.1697140820324421,
+    "opponent": "random"
+  },
+  {
+    "update": 14,
+    "hands": 896,
+    "mean_bb_per_hand": 0.625,
+    "loss": -0.023981551872566342,
+    "opponent": "tight"
+  },
+  {
+    "update": 15,
+    "hands": 960,
+    "mean_bb_per_hand": 2.0234375,
+    "loss": 0.058517309837043285,
+    "opponent": "balanced"
+  },
+  {
+    "update": 16,
+    "hands": 1024,
+    "mean_bb_per_hand": -1.59375,
+    "loss": 0.42799164168536663,
+    "opponent": "maniac"
+  },
+  {
+    "update": 17,
+    "hands": 1088,
+    "mean_bb_per_hand": 1.2890625,
+    "loss": 0.22253384767100215,
+    "opponent": "calling_station"
+  },
+  {
+    "update": 18,
+    "hands": 1152,
+    "mean_bb_per_hand": -2.4140625,
+    "loss": 0.3423942029476166,
+    "opponent": "maniac"
+  },
+  {
+    "update": 19,
+    "hands": 1216,
+    "mean_bb_per_hand": -1.40625,
+    "loss": 0.1604386605322361,
+    "opponent": "random"
+  },
+  {
+    "update": 20,
+    "hands": 1280,
+    "mean_bb_per_hand": 2.671875,
+    "loss": 0.37057772651314735,
+    "opponent": "calling_station"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "hand": 10,
+    "hands": 9,
+    "observed_actions": 21,
+    "confidence": 0.2753003162832404,
+    "posterior": {
+      "balanced": 0.5177269846536743,
+      "calling_station": 0.0003762154987885678,
+      "overfolder": 0.4797777244513459,
+      "maniac": 0.0003567365678673642,
+      "tight": 0.001207773289164968,
+      "random": 0.0005545655391587026
+    },
+    "decisions": 16,
+    "searches": 5,
+    "last_search": {
+      "search_weight": 0.2371420792834708,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.0,
+        0.44828338688656,
+        0.1647953490166707,
+        0.15090380123877745,
+        0.2360174628579918
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 20,
+    "hands": 16,
+    "observed_actions": 30,
+    "confidence": 0.339721501854889,
+    "posterior": {
+      "balanced": 0.6506997925644922,
+      "calling_station": 0.0004913244333317991,
+      "overfolder": 0.3450164039357579,
+      "maniac": 0.0012072664829226427,
+      "tight": 0.0013526176287932776,
+      "random": 0.0012325949547021715
+    },
+    "decisions": 26,
+    "searches": 7,
+    "last_search": {
+      "search_weight": 0.2744377865069521,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.1730609099871886,
+        0.3860133935888832,
+        0.08071074540772678,
+        0.2568470646160229,
+        0.10336788640017856
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 30,
+    "hands": 24,
+    "observed_actions": 46,
+    "confidence": 0.4251166337245856,
+    "posterior": {
+      "balanced": 0.7154971390244712,
+      "calling_station": 0.0006306718993423065,
+      "overfolder": 0.2817588478581556,
+      "maniac": 0.0004565879928388069,
+      "tight": 0.00036768187909072325,
+      "random": 0.0012890713461013775
+    },
+    "decisions": 40,
+    "searches": 11,
+    "last_search": {
+      "search_weight": 0.31289083931565553,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.3942917760855429,
+        0.24059776298631977,
+        0.15035854486400524,
+        0.10665011415960308,
+        0.1081018019045291
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 40,
+    "hands": 33,
+    "observed_actions": 77,
+    "confidence": 0.7281530460047225,
+    "posterior": {
+      "balanced": 0.9902878075325248,
+      "calling_station": 0.0003810409792967084,
+      "overfolder": 0.007108431403772843,
+      "maniac": 0.00035958867303014923,
+      "tight": 0.0013466927471467577,
+      "random": 0.0005164386642288179
+    },
+    "decisions": 67,
+    "searches": 18,
+    "last_search": {
+      "search_weight": 0.4599802634355024,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.2625869284603447,
+        0.38296698501783033,
+        0.0,
+        0.0,
+        0.354446086521825
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 50,
+    "hands": 42,
+    "observed_actions": 98,
+    "confidence": 0.7169733976586705,
+    "posterior": {
+      "balanced": 0.9654552656973412,
+      "calling_station": 0.00036280225324804917,
+      "overfolder": 0.013311677929124983,
+      "maniac": 0.00035619514199496495,
+      "tight": 0.019964459346639384,
+      "random": 0.0005495996316513891
+    },
+    "decisions": 83,
+    "searches": 24,
+    "last_search": {
+      "search_weight": 0.3694754019765558,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.08069511967849781,
+        0.35998778779063356,
+        0.11436291287946904,
+        0.09938624346858155,
+        0.3455679361828181
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 60,
+    "hands": 50,
+    "observed_actions": 112,
+    "confidence": 0.7753609807390416,
+    "posterior": {
+      "balanced": 0.9846419140596854,
+      "calling_station": 0.00035931483269295876,
+      "overfolder": 0.011099427178627962,
+      "maniac": 0.00035373206032069716,
+      "tight": 0.002992974744074823,
+      "random": 0.0005526371245980939
+    },
+    "decisions": 93,
+    "searches": 26,
+    "last_search": {
+      "search_weight": 0.4438947776904091,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.0,
+        0.4124739363854581,
+        0.1719116673455037,
+        0.0874230461140673,
+        0.328191350154971
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 70,
+    "hands": 59,
+    "observed_actions": 140,
+    "confidence": 0.7898013399268069,
+    "posterior": {
+      "balanced": 0.9784873706138224,
+      "calling_station": 0.00036879068780257154,
+      "overfolder": 0.010438710145602284,
+      "maniac": 0.00035649990770820523,
+      "tight": 0.009859142747136746,
+      "random": 0.0004894858979277359
+    },
+    "decisions": 114,
+    "searches": 34,
+    "last_search": {
+      "search_weight": 0.5145425748122713,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.29499204731485273,
+        0.2968638912080358,
+        0.06219318722408898,
+        0.21819677384484698,
+        0.12775410040817553
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  },
+  {
+    "hand": 80,
+    "hands": 68,
+    "observed_actions": 156,
+    "confidence": 0.7505792018278483,
+    "posterior": {
+      "balanced": 0.950372475841128,
+      "calling_station": 0.00060233355940209,
+      "overfolder": 0.00705730736427476,
+      "maniac": 0.0020743424813626492,
+      "tight": 0.00040127342259684695,
+      "random": 0.03949226733123582
+    },
+    "decisions": 129,
+    "searches": 41,
+    "last_search": {
+      "search_weight": 0.5036761148330228,
+      "samples": 4,
+      "depth": 1,
+      "visited_information_sets": 1,
+      "legal_probabilities": [
+        0.3215409152810586,
+        0.6784590847189415,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gto_or_safety_guarantee": false
+    }
+  }
+]

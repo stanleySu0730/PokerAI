@@ -1,0 +1,65 @@
+{
+  "timing_scope": "Nine uncached full-result requests per repeat; model loading excluded. Three spots across three policy tabs. Samples=8, depth=1, seed=7.",
+  "before_median_batch_ms": 164.0952999878209,
+  "after_median_batch_ms": 164.9559999932535,
+  "median_delta_percent": 0.524512283713463,
+  "nine_seeded_signatures_identical": true,
+  "conclusion": "One sequential three-repeat diagnostic: about half a percent difference, not evidence of a speed improvement or meaningful regression. The proof adds cold work on eligible river hands.",
+  "guard_cases": [
+    {
+      "case": "quads",
+      "cold_ms": [
+        17.800700006773695,
+        18.48450000397861,
+        18.317999987630174
+      ],
+      "median_cold_ms": 18.317999987630174,
+      "cached_1000_ms": 0.19219997921027243,
+      "maximum_opponent_combinations": 990
+    },
+    {
+      "case": "nut_flush",
+      "cold_ms": [
+        18.218200013507158,
+        18.142899993108585,
+        17.78670001658611
+      ],
+      "median_cold_ms": 18.142899993108585,
+      "cached_1000_ms": 0.17290000687353313,
+      "maximum_opponent_combinations": 990
+    },
+    {
+      "case": "nut_straight",
+      "cold_ms": [
+        18.42829998349771,
+        19.328700000187382,
+        18.282600009115413
+      ],
+      "median_cold_ms": 18.42829998349771,
+      "cached_1000_ms": 0.16289998893626034,
+      "maximum_opponent_combinations": 990
+    },
+    {
+      "case": "dry_top_set",
+      "cold_ms": [
+        18.287999992026016,
+        18.54240000830032,
+        18.389300006674603
+      ],
+      "median_cold_ms": 18.389300006674603,
+      "cached_1000_ms": 0.15730000450275838,
+      "maximum_opponent_combinations": 990
+    },
+    {
+      "case": "board_nuts",
+      "cold_ms": [
+        10.288599994964898,
+        10.416900011477992,
+        10.128499998245388
+      ],
+      "median_cold_ms": 10.288599994964898,
+      "cached_1000_ms": 0.1592000189702958,
+      "maximum_opponent_combinations": 990
+    }
+  ]
+}
