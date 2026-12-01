@@ -13,7 +13,6 @@ from .config import DEFAULT_STACK, MAX_BET_SIZES, POT_BET_FRACTIONS
 
 def run_session(agent, opponent, decks, action_seeds, stack, switch=None, log_hands=False):
     rewards, latency, traces, histories = [], [], [], []
-    searches_before = 0
     for hand, (deck, seed) in enumerate(zip(decks, action_seeds)):
         hero = hand % 2
         button = (hand // 2) % 2

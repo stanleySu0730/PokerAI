@@ -6,15 +6,9 @@ posterior or an entered/solved range. Zero sampled mass does not exclude a hand.
 from collections import Counter
 from functools import lru_cache
 from itertools import combinations
-from pokerai.holdem.cards import RANKS, show
+from pokerai.holdem.cards import RANKS, hand_class, show
 
 GRID_RANKS = RANKS[::-1]
-
-
-def hand_class(hole):
-    high, low = sorted(hole, key=lambda c: c // 4, reverse=True)
-    ranks = RANKS[high // 4] + RANKS[low // 4]
-    return ranks if high // 4 == low // 4 else ranks + ("s" if high % 4 == low % 4 else "o")
 
 
 @lru_cache(maxsize=128)

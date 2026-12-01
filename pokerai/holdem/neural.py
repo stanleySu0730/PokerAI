@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from torch import nn
 from torch.distributions import Categorical
-from .engine import HoldemState, N_ACTIONS
+from .engine import HoldemState, N_ACTIONS, call_pot_odds
 from .opponent import HoldemOpponentModel
 from .policies import HeuristicPolicy, PROFILE_NAMES, draws, strength, masked_normalize
 from .sanity import policy_action_mask, POKER_SANITY_VERSION
@@ -36,7 +36,7 @@ def encode(obs, model=None):
                          strength(obs.hole, obs.board), fd, sd,
                          float(len(set(board_ranks)) < len(board_ranks)),
                          max((sum(c % 4 == s for c in obs.board) for s in range(4)), default=0) / 5,
-                         float(obs.to_call > 0), obs.to_call / max(1, obs.pot + obs.to_call),
+                         float(obs.to_call > 0), call_pot_odds(obs.to_call, obs.pot, obs.stacks[p]),
                          min(obs.stacks) / max(obs.starting_stacks)]
     recent = obs.history[-8:]
     offset = 126 + (8 - len(recent)) * 8

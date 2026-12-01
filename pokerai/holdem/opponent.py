@@ -84,10 +84,11 @@ class HoldemOpponentModel:
         weights = self.weights * np.exp(logs - logs.max())
         weights /= weights.sum()
         value = strength(obs.hole, obs.board)
-        probs = sum(w * style_probabilities(name, obs.hole, obs.board, obs.to_call,
-                                           obs.pot, obs.stacks[obs.player], obs.legal_mask, value)
-                    for w, name in zip(weights, PROFILE_NAMES))
-        return masked_normalize(probs, obs.legal_mask)
+        mask = obs.legal_mask
+        to_call, pot, stack = obs.to_call, obs.pot, obs.stacks[obs.player]
+        probs = sum(w * style_probabilities(name, obs.hole, obs.board, to_call, pot, stack, mask, value)
+                    for w, name in zip(weights, PROFILE_NAMES) if w != 0)
+        return masked_normalize(probs, mask)
 
     def summary(self):
         return {"hands": self.hands, "observed_actions": self.observed_actions,

@@ -723,3 +723,23 @@ Direct per-combo range editing, UI evidence learned from observed hands, full
 legal earlier-street replay and rendered browser QA also remain outstanding.
 DOM/HTTP checks are not visual verification. This run establishes neither
 certified GTO nor solved ranges, professional strength or profitability.
+
+## November 30, 2026, manual optimization
+
+- `pokerai/holdem/engine.py:20` shares the call pot-odds calculation with
+  the opponent heuristics (`policies.py:80`), neural inputs (`neural.py:39`),
+  and study response (`pokerai/web/analysis.py:358`). Facing 40 BB in a 46 BB
+  pot with 10 BB behind, the policy input now uses 10 / 26 (38.46%) instead
+  of 40 / 86 (46.51%), because the extra 30 BB is returned. Regression
+  coverage in `tests/test_web_analysis.py:206` checks both positions and
+  compares the heuristic with the equivalent matched-size bet.
+- `pokerai/holdem/opponent.py:87` reuses observation values and evaluates
+  only styles with nonzero posterior weight when choosing a rollout action.
+  A benchmark of 600 calls with the Calling Station profile reduced the
+  median from 196 ms to 61 ms, with six style evaluations reduced to one
+  per call. The three-spot benchmark reproduced the same seeded outputs
+  and did not establish a full-analysis speed gain.
+- All 125 Python tests and four JavaScript suites passed. The before and
+  after 180-case reports in `tmp/ponytail-20261130/` match exactly, with zero
+  hard-rule violations and twelve existing strategy flags on 7–2 offsuit
+  opens and pocket aces facing small flop bets.

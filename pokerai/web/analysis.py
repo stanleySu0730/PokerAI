@@ -5,12 +5,12 @@ from pathlib import Path
 import json
 import time
 import numpy as np
-from pokerai.holdem.cards import card, show, evaluate, CATEGORIES
-from pokerai.holdem.engine import HoldemState, ACTION_NAMES
+from pokerai.holdem.cards import card, evaluate, CATEGORIES
+from pokerai.holdem.engine import HoldemState, STREET_NAMES, call_pot_odds
 from pokerai.holdem.agent import HoldemAdaptiveAgent
 from pokerai.holdem.neural import load_holdem_ppo, NeuralPolicy
 from pokerai.holdem.opponent import HoldemOpponentModel
-from pokerai.holdem.policies import PROFILE_NAMES, masked_normalize, decision_probabilities
+from pokerai.holdem.policies import PROFILE_NAMES, decision_probabilities
 from pokerai.holdem.sanity import poker_sanity_rules, POKER_SANITY_VERSION
 from pokerai.holdem.search import load_blueprint, rollout
 from pokerai.holdem.config import DEFAULT_STACK_BB, DEFAULT_CHECKPOINT, DEFAULT_BLUEPRINT, MAX_BET_SIZES, POT_BET_FRACTIONS
@@ -36,8 +36,8 @@ def event_action(event):
 
 
 def validate_opponent_action(obs, selected):
-    events = [event for event in obs.history if event.player != obs.player and event.street == obs.street]
-    last = events[-1] if events else None
+    last = next((event for event in reversed(obs.history)
+                 if event.player != obs.player and event.street == obs.street), None)
     actual = event_action(last) if last is not None else "none"
     matches = selected == "auto" or selected == actual
     if last is not None and selected in ("bet", "raise"):
@@ -49,7 +49,7 @@ def validate_opponent_action(obs, selected):
     return actual
 
 
-def chips(value, label, minimum=0, maximum=2000):
+def chips(value, label, minimum=0, maximum=2000, *, chips_per_bb=CHIPS_PER_BB):
     if isinstance(value, bool):
         raise ValueError(f"{label} must be a number")
     try:
@@ -58,7 +58,10 @@ def chips(value, label, minimum=0, maximum=2000):
             raise ValueError(f"{label} must be between {minimum} and {maximum} BB")
         if number != number.quantize(Decimal("0.01")):
             raise ValueError(f"{label} supports up to two decimal places")
-        return int(number * CHIPS_PER_BB)
+        amount = number * chips_per_bb
+        if amount != int(amount):
+            raise ValueError(f"{label} must be in increments of {1 / chips_per_bb:g} BB")
+        return int(amount)
     except InvalidOperation as error:
         raise ValueError(f"{label} must be a number") from error
 
@@ -140,6 +143,7 @@ def build_observation(payload):
         if own and not owed:
             raise ValueError("Matched bets finish a street; advance the board or set your current-street contribution to zero")
         state = HoldemState.__new__(HoldemState)
+        state.pot_sizing_seat = None
         available = [c for c in range(52) if c not in (*hole, *board)]
         state.holes = [hole, tuple(available[:2])]
         state.deck = available[2:]
@@ -263,6 +267,11 @@ class AnalysisService:
         self.cache = OrderedDict()
         self.value_cache = OrderedDict()
 
+    def adaptive_agent(self, model, samples, depth, seed):
+        agent = HoldemAdaptiveAgent(self.network, self.blueprint, samples=samples, depth=depth, seed=seed)
+        agent.model, agent.policy = model, NeuralPolicy(self.network, model)
+        return agent
+
     def compare(self, payload):
         """Hold the node, policy mode and sampling settings fixed; change the opponent.
 
@@ -302,13 +311,13 @@ class AnalysisService:
             self.cache.move_to_end(key)
             return {**self.cache[key], "cached": True, "values_cached": True}
         start = time.perf_counter()
-        neural = NeuralPolicy(self.network, model)
         if mode == "adaptive":
-            agent = HoldemAdaptiveAgent(self.network, self.blueprint, samples=samples, depth=depth, seed=seed)
-            agent.model, agent.policy = model, neural
+            agent = self.adaptive_agent(model, samples, depth, seed)
+            neural = agent.policy
             frequencies = agent.probabilities(obs)
             search_used = agent.searches > 0
         else:
+            neural = NeuralPolicy(self.network, model)
             frequencies = (neural if mode == "neural" else self.blueprint).probabilities(obs)
             search_used = False
         frequencies = decision_probabilities(frequencies, obs)
@@ -325,17 +334,16 @@ class AnalysisService:
             self.value_cache[value_key] = (estimates, equity, opponent_range)
             if len(self.value_cache) > 64:
                 self.value_cache.popitem(last=False)
+        effective_call = min(obs.to_call, obs.stacks[0])
         actions, other_actions = [], []
         for action in np.flatnonzero(obs.legal_mask):
             action = int(action)
             target = obs.legal_targets[action]
             entry = {"id": action, "label": action_label(obs, action), "frequency": float(frequencies[action]),
-                            "amount_bb": min(obs.to_call, obs.stacks[0]) / obs.big_blind if action == 1 else (
+                            "amount_bb": effective_call / obs.big_blind if action == 1 else (
                                 (target - obs.street_contributions[0]) / obs.big_blind if action >= 2 else 0),
                             "raise_to_bb": target / obs.big_blind if action >= 2 else None, **estimates[action]}
             (other_actions if action >= 2 and frequencies[action] == 0 else actions).append(entry)
-        effective_call = min(obs.to_call, obs.stacks[0])
-        contestable_pot = obs.pot - max(0, obs.to_call - effective_call)
         result = {"actions": actions, "recommended": max(actions, key=lambda a: a["frequency"])["id"],
                   "other_actions": other_actions,
                   "poker_sanity": {"rules": list(poker_sanity_rules(obs)), "source": "explicit_cash_game_rules",
@@ -347,11 +355,11 @@ class AnalysisService:
                                  "preserve_fold_call_mass": True, "passive_mass_stage": "after_poker_sanity"},
                   "equity": equity, "equity_samples": samples, "opponent_range": opponent_range,
                   "pot_bb": obs.pot / obs.big_blind,
-                  "pot_odds": effective_call / max(1, contestable_pot + effective_call),
+                  "pot_odds": call_pot_odds(obs.to_call, obs.pot, obs.stacks[obs.player]),
                   "spr": min(obs.stacks) / max(obs.pot, obs.big_blind),
                   "made_hand": CATEGORIES[evaluate((*obs.hole, *obs.board))[0]] if len(obs.board) >= 3 else (
                       "Pocket pair" if obs.hole[0] // 4 == obs.hole[1] // 4 else "Suited" if obs.hole[0] % 4 == obs.hole[1] % 4 else "Offsuit"),
-                  "street": ("Preflop", "Flop", "Turn", "River")[obs.street], "mode": mode,
+                  "street": STREET_NAMES[obs.street].capitalize(), "mode": mode,
                   "trained_stack_bb": self.trained_stack_bb,
                   "opponent": model.assumption, "player_model": model.description(),
                   "blueprint": {**self.blueprint.provenance(obs), "used_by_policy": mode != "neural"},

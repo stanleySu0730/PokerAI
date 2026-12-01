@@ -5,6 +5,8 @@ from unittest.mock import patch
 import numpy as np
 from pokerai.web.analysis import build_observation, AnalysisService, AssumedOpponent, CHIPS_PER_BB, event_action, evaluate_actions
 from pokerai.holdem.cards import card
+from pokerai.holdem.neural import encode
+from pokerai.holdem.policies import HeuristicPolicy
 
 
 def spot(**changes):
@@ -202,10 +204,18 @@ class AnalysisTests(unittest.TestCase):
                 self.assertAlmostEqual(next(a["ev_bb"] for a in result["actions"] if a["id"] == 0), 0)
 
     def test_fold_ev_is_zero_and_overbet_pot_odds_are_capped(self):
-        result = self.service.analyze(spot(to_call_bb=40, pot_bb=46, opponent_stack_bb=0, hero_stack_bb=10))
-        self.assertEqual([a["id"] for a in result["actions"]], [0, 1])
-        self.assertAlmostEqual(result["actions"][0]["ev_bb"], 0)
-        self.assertAlmostEqual(result["pot_odds"], 10 / 26)
+        for position in ("IP", "OOP"):
+            with self.subTest(position=position):
+                payload = spot(position=position, to_call_bb=40, pot_bb=46, opponent_stack_bb=0, hero_stack_bb=10)
+                result = self.service.analyze(payload)
+                self.assertEqual([a["id"] for a in result["actions"]], [0, 1])
+                self.assertAlmostEqual(result["actions"][0]["ev_bb"], 0)
+                self.assertAlmostEqual(result["pot_odds"], 10 / 26)
+                overbet = build_observation(payload)
+                matched = build_observation({**payload, "to_call_bb": 10, "pot_bb": 16})
+                self.assertAlmostEqual(encode(overbet)[124], result["pot_odds"])
+                np.testing.assert_array_equal(HeuristicPolicy().probabilities(overbet),
+                                              HeuristicPolicy().probabilities(matched))
 
     def test_unbeatable_river_has_full_equity(self):
         result = self.service.analyze(spot(hole=["As", "Ks"], board=["Qs", "Js", "Ts", "2h", "3c"],

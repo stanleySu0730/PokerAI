@@ -23,6 +23,13 @@ def show(c: int) -> str:
     return RANKS[c // 4] + SUITS[c % 4]
 
 
+def hand_class(hole):
+    """Map two private cards to one of the 169 rank/suitedness classes."""
+    high, low = sorted(hole, key=lambda c: c // 4, reverse=True)
+    ranks = RANKS[high // 4] + RANKS[low // 4]
+    return ranks if high // 4 == low // 4 else ranks + ("s" if high % 4 == low % 4 else "o")
+
+
 def straight_high(ranks) -> int:
     values = set(ranks)
     if 14 in values:

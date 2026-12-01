@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10171d">
+  <title>Player console · SUPERNIT Academy</title>
+  <link rel="icon" href="/supernit-academy-logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="/play.css">
+  <script defer src="/play.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/" aria-label="SUPERNIT Academy home"><img src="/supernit-academy-logo.jpg" width="46" height="46" alt=""><span>SUPERNIT <b>Academy</b></span></a>
+    <nav aria-label="Workspace"><a href="/play" aria-current="page">Player console</a><a href="/">Spot study</a></nav>
+  </header>
+  <main>
+    <div class="heading"><div><h1>Heads-up Hold’em</h1><p>No-limit cash <span>·</span> 100 BB per player</p></div>
+      <div class="blinds"><small>Blinds</small><strong>0.5 / 1 BB</strong></div>
+    </div>
+    <div class="workspace">
+      <section class="table-panel" aria-label="Poker table">
+        <div class="table-scene" id="table-scene">
+          <h2 id="street">Table ready</h2>
+          <div class="seat far-seat" id="bot-seat" role="group" aria-label="Opponent seat">
+            <div class="nameplate"><strong id="bot-name">Balanced</strong><span id="bot-stack">100 BB</span>
+              <span class="dealer" id="bot-dealer" title="Dealer button · small blind" aria-label="Dealer button" hidden>D</span></div>
+            <div id="bot-cards" class="cards pocket" aria-label="Opponent cards"></div>
+          </div>
+          <div class="wager far-wager" id="bot-wager" hidden><i class="chip" aria-hidden="true"></i><span></span></div>
+          <div class="community">
+            <div id="deal-area"></div>
+            <div class="pot"><span class="chip-stack" aria-hidden="true"><i class="chip"></i><i class="chip"></i><i class="chip"></i></span>
+              <span id="pot-label">Pot</span><strong id="pot">0 BB</strong></div>
+            <div id="board" class="cards board" aria-label="Community cards"></div>
+          </div>
+          <div class="wager near-wager" id="hero-wager" hidden><i class="chip" aria-hidden="true"></i><span></span></div>
+          <div class="seat near-seat" id="hero-seat" role="group" aria-label="Your seat">
+            <div class="nameplate"><strong id="hero-name">You</strong><span id="hero-stack">100 BB</span>
+              <span class="dealer" id="hero-dealer" title="Dealer button · small blind" aria-label="Dealer button" hidden>D</span></div>
+            <div id="hero-cards" class="cards pocket" aria-label="Your cards"></div>
+          </div>
+        </div>
+        <div class="controls" id="action-dock"><div class="decision"><p id="status" role="status">Choose an opponent and deal your first hand.</p>
+          <div id="actions" class="actions" aria-label="Table actions"></div>
+          </div>
+          <form id="custom-sizing" hidden>
+            <label id="size-label" for="raise-to">Custom raise to (BB)</label>
+            <div class="size-entry">
+              <input id="raise-to" type="number" inputmode="decimal" required aria-describedby="size-range">
+              <button id="submit-size" class="raise" type="submit">Raise</button>
+            </div>
+            <small id="size-range"></small>
+          </form>
+          <div id="error" role="alert" hidden></div><button id="retry" class="secondary" hidden>Reload hand</button>
+        </div>
+      </section>
+      <aside>
+        <section class="side-panel settings"><h2>Table settings</h2>
+          <div class="opponent-setting"><label for="opponent">Opponent type</label>
+          <select id="opponent">
+            <option value="balanced">Balanced</option><option value="calling_station">Calling station</option>
+            <option value="overfolder">Overfolder</option><option value="maniac">Maniac</option>
+            <option value="tight">Tight</option><option value="random">Random</option>
+          </select>
+          <p id="style-note"></p></div>
+          <div><label for="position">Your seat</label>
+          <select id="position"><option value="alternate">Alternate each hand</option><option value="button">Button / small blind</option><option value="big_blind">Big blind</option></select>
+          </div>
+        </section>
+        <section class="side-panel history"><h2>Hand history</h2><ol id="history"></ol><p id="empty-history">Actions appear here as the hand plays out.</p></section>
+      </aside>
+    </div>
+    <section id="review" class="review" hidden aria-labelledby="review-title">
+      <h2 id="review-title">Post-hand review</h2>
+      <p id="review-note" role="status"></p><ol id="decisions"></ol>
+    </section>
+  </main>
+</body>
+</html>

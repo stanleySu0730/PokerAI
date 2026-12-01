@@ -1,5 +1,4 @@
 """Confidence-weighted adaptation, search, and a measured frozen-policy guard."""
-import numpy as np
 from .game import CARDS, HISTORIES, TablePolicy, actor, info_key
 from .mccfr import MCCFR
 from .metrics import exploitability

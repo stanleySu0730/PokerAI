@@ -17,6 +17,13 @@ STREET_NAMES = ("preflop", "flop", "turn", "river")
 N_ACTIONS = 5
 
 
+def call_pot_odds(to_call, pot, stack):
+    """Break-even equity for a call, excluding chips the opponent must get back."""
+    call = min(to_call, stack)
+    contestable_pot = pot - (to_call - call)
+    return call / max(1, contestable_pot + call)
+
+
 @dataclass(frozen=True)
 class ActionEvent:
     player: int
@@ -60,6 +67,7 @@ class Observation:
     rewards: tuple[float, float] | None
     opponent_hole: tuple[int, int] | None
     legal_targets: tuple[int, ...]
+    pot_sizing_seat: int | None = None
 
     @property
     def pot(self):
@@ -75,7 +83,8 @@ class Observation:
 
 
 class HoldemState:
-    def __init__(self, seed=7, stacks=200, button=0, small_blind=1, big_blind=2, deck=None):
+    def __init__(self, seed=7, stacks=200, button=0, small_blind=1, big_blind=2, deck=None,
+                 *, pot_sizing_seat=None):
         starting = (stacks, stacks) if isinstance(stacks, int) else tuple(stacks)
         if len(starting) != 2 or any(not isinstance(s, int) or s < 1 for s in starting):
             raise ValueError("Two positive integer stacks required")
@@ -84,6 +93,7 @@ class HoldemState:
         self.starting_stacks = starting
         self.stacks = list(starting)
         self.button = button
+        self.pot_sizing_seat = pot_sizing_seat
         self.small_blind, self.big_blind = small_blind, big_blind
         shuffled = np.random.default_rng(seed).permutation(52).tolist() if deck is None else list(deck)
         if len(shuffled) != 52 or set(shuffled) != set(range(52)):
@@ -131,6 +141,16 @@ class HoldemState:
         self.contributions[player] += amount
         self.street_contributions[player] += amount
 
+    def raise_to_bounds(self):
+        """Inclusive street totals in chips, including a short all-in as the sole size."""
+        player = self.actor
+        if self.terminal or self.stacks[1 - player] == 0:
+            return None
+        maximum = self.street_contributions[player] + self.stacks[player]
+        if maximum <= self.current_bet:
+            return None
+        return min(self.current_bet + self.last_full_raise, maximum), maximum
+
     def legal_targets(self, player=None):
         player = self.actor if player is None else player
         if self.terminal or player != self.actor:
@@ -139,9 +159,9 @@ class HoldemState:
         targets = [-1, self.street_contributions[player] + min(owed, self.stacks[player]), -1, -1, -1]
         if owed:
             targets[0] = 0
-        maximum = self.street_contributions[player] + self.stacks[player]
-        if self.stacks[1 - player] > 0 and maximum > self.current_bet:
-            minimum = self.current_bet + self.last_full_raise
+        bounds = self.raise_to_bounds()
+        if bounds is not None:
+            minimum, maximum = bounds
             after_call_pot = self.pot + min(owed, self.stacks[player])
             targets[4] = maximum  # short all-in raises are permitted
             for slot, fraction in zip((2, 3), POT_BET_FRACTIONS):
@@ -150,6 +170,10 @@ class HoldemState:
                     targets[slot] = target
             if targets[2] == targets[3]:
                 targets[3] = -1
+            # Practice shortcuts and coach frequencies use the pot-size menu.
+            # A human can also submit any legal street total through act().
+            if player == self.pot_sizing_seat and maximum > max(minimum, self.current_bet + after_call_pot):
+                targets[4] = -1
         return tuple(targets)
 
     def observation(self, player=None):
@@ -162,7 +186,7 @@ class HoldemState:
                            tuple(self.street_contributions), self.current_bet, self.last_full_raise,
                            self.big_blind, self.small_blind, self.actor, tuple(sorted(self.pending)),
                            tuple(self.history), self.terminal, self.rewards, opponent_hole,
-                           self.legal_targets(player))
+                           self.legal_targets(player), self.pot_sizing_seat)
 
     def step(self, action: int):
         if not isinstance(action, (int, np.integer)) or not 0 <= action < N_ACTIONS:
@@ -188,12 +212,12 @@ class HoldemState:
         if kind not in ("fold", "call", "raise"):
             raise ValueError("Unknown action kind")
         if kind == "raise":
-            maximum = self.street_contributions[player] + self.stacks[player]
-            if not isinstance(raise_to, int) or not self.current_bet < raise_to <= maximum or self.stacks[1 - player] == 0:
-                raise ValueError("Invalid raise-to amount")
-            increment = raise_to - self.current_bet
-            if increment < self.last_full_raise and raise_to != maximum:
-                raise ValueError("A short raise must be an all-in")
+            bounds = self.raise_to_bounds()
+            if bounds is None:
+                raise ValueError("Raising is unavailable at this decision")
+            minimum, maximum = bounds
+            if type(raise_to) is not int or not minimum <= raise_to <= maximum:
+                raise ValueError(f"Choose a street total from {minimum / self.big_blind:g} to {maximum / self.big_blind:g} BB")
         event = ActionEvent(player, self.street, tuple(self.board), self.pot, tuple(self.stacks),
                             tuple(self.street_contributions), self.current_bet, self.last_full_raise,
                             self.button, kind, raise_to, abstract_action,
@@ -279,6 +303,7 @@ class HoldemState:
             raise ValueError("Simulation cards collide")
         state = cls.__new__(cls)
         state.starting_stacks = obs.starting_stacks
+        state.pot_sizing_seat = obs.pot_sizing_seat
         state.stacks = list(obs.stacks)
         state.button, state.small_blind, state.big_blind = obs.button, obs.small_blind, obs.big_blind
         state.holes = [None, None]

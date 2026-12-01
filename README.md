@@ -2,7 +2,11 @@
 
 ## Interactive browser interface
 
-**Version 0.3 adds a local spot-study frontend.** Double-click `Open_SUPERNIT_Academy.cmd`, or select **SUPERNIT Academy Study UI** in PyCharm. The local Python server opens `http://127.0.0.1:8765` in your browser. Keep its terminal running while studying; Ctrl+C stops it.
+Double-click `Open_SUPERNIT_Academy.cmd`, or select **SUPERNIT Academy Study UI** in PyCharm. The local server opens the **Player console** at `http://127.0.0.1:8765/play`. Select **Spot study** to open the existing analysis workspace at `/`. Keep the terminal open while playing.
+
+In **Player console**, choose one of six simulated opponent types and press **Deal hand**. Each hand starts with 100 BB per player. By default you start on the button and alternate seats on each deal. Use the half-pot or pot shortcut, or enter a **Custom bet** or **Custom raise to** in increments of 0.01 BB. The amount is your total contribution on this street. For example, opening to 2.25 BB from the small blind adds 1.75 BB. The input shows the legal range up to all-in. The bot samples its selected style using its own cards, the poker safeguards, and up to two bet sizes. A fold ends the hand immediately. A called all-in deals the remaining board to the river for showdown.
+
+After settlement, **Post-hand review** shows each decision you made and the adaptive model’s most frequent action. The review records the exact amount played and shows a strategy frequency for sizes in the coach’s menu. Coaching uses the selected opponent profile and the cards and action history visible when you acted. Refreshing the tab resumes the hand while the server retains it. Hands live in memory, with room for the 64 most recently used hands.
 
 ```powershell
 python main.py ui

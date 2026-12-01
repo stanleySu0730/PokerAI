@@ -310,13 +310,22 @@ function renderComparison(result,key=JSON.stringify(payload())) {
   $('comparison-meta').textContent=result.samples+' EV draws per model · lookahead setting '+result.depth+' · '+fmt(result.elapsed_ms)+' ms · '+reused+'/2 results cached. Δ is selected minus unknown in percentage points.';
   refreshComparisonState();
 }
+async function requestStudy(path, body, fallbackError) {
+  const response = await fetch(path, {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body,
+  });
+  const result = await response.json();
+  if (!response.ok) throw Error(result.error || fallbackError);
+  return result;
+}
 async function comparePlayer() {
   if(state.busy)return;const error=validation();if(error){showError(error);return;}
   if(!state.ready){showError('Start the local SUPERNIT Academy server before comparing.');return;}
-  hideError();const request=payload(),key=JSON.stringify(request);state.busy=true;$('compare-label').textContent='Comparing…';$('compare-status').textContent='Comparing assumptions';refreshAnalyzeButton();
+  hideError();const key=JSON.stringify(payload());state.busy=true;$('compare-label').textContent='Comparing…';$('compare-status').textContent='Comparing assumptions';refreshAnalyzeButton();
   try{
-    const response=await fetch('/api/compare',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(request)});
-    const result=await response.json();if(!response.ok)throw Error(result.error||'Comparison failed');
+    const result = await requestStudy('/api/compare', key, 'Comparison failed');
     if(JSON.stringify(payload())===key){renderResult(result.selected);renderComparison(result,key);}
     else{$('compare-status').textContent='Spot changed · compare again';toast('Spot changed while comparing. Run it again.');}
   }catch(error){showError(error.message||'Could not reach the local engine');$('compare-status').textContent='Comparison unavailable';}
@@ -344,8 +353,12 @@ function renderResult(result) {
 }
 async function analyze() {
   if(state.busy)return;const error=validation();if(error){showError(error);return;}if(!state.ready){showError('Start the local SUPERNIT Academy server before analyzing.');return;}
-  hideError();const request=payload();const requestKey=JSON.stringify(request);state.busy=true;$('analyze').classList.add('loading');$('analyze-label').textContent='Analyzing…';$('result-status').textContent='Simulating continuations';refreshAnalyzeButton();
-  try{const response=await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(request)});const result=await response.json();if(!response.ok)throw Error(result.error||'Analysis failed');if(JSON.stringify(payload())===requestKey)renderResult(result);else{$('result-status').textContent='Spot changed';toast('Spot changed while analyzing. Run it again.');}}
+  hideError();const requestKey=JSON.stringify(payload());state.busy=true;$('analyze').classList.add('loading');$('analyze-label').textContent='Analyzing…';$('result-status').textContent='Simulating continuations';refreshAnalyzeButton();
+  try {
+    const result = await requestStudy('/api/analyze', requestKey, 'Analysis failed');
+    if (JSON.stringify(payload()) === requestKey) renderResult(result);
+    else {$('result-status').textContent='Spot changed';toast('Spot changed while analyzing. Run it again.');}
+  }
   catch(error){showError(error.message||'Could not reach the local engine');$('result-status').textContent='Analysis unavailable';}
   finally{state.busy=false;$('analyze').classList.remove('loading');$('analyze-label').textContent='Analyze spot';refreshAnalyzeButton();}
 }

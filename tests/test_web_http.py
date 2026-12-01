@@ -133,6 +133,26 @@ class HttpTests(unittest.TestCase):
         self.assertEqual(self.request("/../checkpoints/holdem_ppo.pt")[0], 404)
         self.assertEqual(self.request("/api/unknown", {})[0], 404)
 
+    def test_player_console_routes_hide_review_until_the_hand_ends(self):
+        for path in ("/play", "/play.css", "/play.js"):
+            self.assertEqual(self.request(path)[0], 200)
+        route = "/api/play/"
+        status, _, body = self.request(route + "deal", {"opponent": "tight", "seat": "button"})
+        self.assertEqual(status, 200)
+        start = json.loads(body)
+        key = {"hand_id": start["hand_id"]}
+        self.assertEqual(self.request(route + "review", key)[0], 409)
+        self.assertEqual(self.request(route + "state", {"hand_id": "missing"})[0], 404)
+        self.assertEqual(self.request(route + "state", key, origin="https://example.com")[0], 403)
+        args = {**key, "action": 0, "revision": 0}
+        status, _, body = self.request(route + "act", args)
+        self.assertEqual(status, 200)
+        self.assertIsNone(json.loads(body)["opponent_hole"])
+        self.assertEqual(self.request(route + "act", args)[0], 409)
+        status, _, body = self.request(route + "review", key)
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(body)["decisions"][0]["played"], "Fold")
+
 
 if __name__ == "__main__":
     unittest.main()

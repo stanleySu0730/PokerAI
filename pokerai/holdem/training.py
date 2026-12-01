@@ -1,13 +1,6 @@
 """Auditable decision coverage for full-hand Hold'em training."""
-from .cards import RANKS
+from .cards import hand_class as preflop_class
 from .engine import STREET_NAMES
-
-
-def preflop_class(hole):
-    """Map two private cards to one of the 169 rank/suitedness classes."""
-    high, low = sorted(hole, key=lambda c: c // 4, reverse=True)
-    ranks = RANKS[high // 4] + RANKS[low // 4]
-    return ranks if high // 4 == low // 4 else ranks + ("s" if high % 4 == low % 4 else "o")
 
 
 class TrainingCoverage:

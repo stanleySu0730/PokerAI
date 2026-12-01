@@ -1,7 +1,7 @@
 """Legal masked policies, interpretable synthetic opponents, and card features."""
 import numpy as np
 from .cards import evaluate
-from .engine import N_ACTIONS
+from .engine import N_ACTIONS, call_pot_odds
 from .config import MAX_BET_SIZES, BLUEPRINT_PRIOR_DECISIONS
 from .sanity import policy_action_mask
 
@@ -77,7 +77,7 @@ def style_probabilities(name, hole, board, to_call, pot, stack, mask, estimated_
     value = strength(hole, board) if estimated_strength is None else estimated_strength
     if name == "random":
         return masked_normalize(np.ones(N_ACTIONS), mask)
-    odds = to_call / max(1, pot + to_call)
+    odds = call_pot_odds(to_call, pot, stack)
     facing = to_call > 0
     sigmoid = lambda x: 1 / (1 + np.exp(np.clip(-x, -50, 50)))
     if name == "calling_station":

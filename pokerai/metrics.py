@@ -1,5 +1,4 @@
 """Exact values and information-set-consistent best responses for Kuhn."""
-from itertools import product
 import numpy as np
 from .game import CARDS, DEALS, HISTORIES, TERMINALS, TablePolicy, actor, info_key, payoff
 
