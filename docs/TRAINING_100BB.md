@@ -4,10 +4,9 @@ The default is **100 big blinds per player at the start of each hand**:
 200 chips each with blinds 1/2. The two players have 200BB combined. Every
 training hand starts preflop; stacks reset between hands.
 
-The runtime policy now retains at most two bet sizes, as documented in
-`BET_SIZING.md`. This does not change the saved checkpoint weights. The
-included execution benchmark below predates that selection rule; regenerate
-evaluation outputs when comparing the current runtime policy.
+The runtime policy retains at most two bet sizes. The included execution
+benchmark predates that rule. Regenerate evaluation outputs when comparing the
+current runtime policy.
 
 `pokerai/holdem/config.py` defines the defaults used by training, console play,
 evaluation, and the browser's model loader. Explicit `--stack` overrides remain
@@ -59,8 +58,8 @@ distinct `--output` paths and a matching `--blueprint` for alternatives.
 
 The included execution benchmark contains 1,536 hands across six synthetic
 opponents and four agent variants. Its two 32-hand sessions per comparison
-are too small to establish poker strength. Earlier 20BB benchmarks stay in
-`results_holdem/` and are documented in `HOLDEM_IMPLEMENTATION_NOTES.md`.
+are too small to establish poker strength. The earlier 20BB benchmark is in
+[results_holdem](../results_holdem/benchmark.json).
 
 ## Study preflop
 
@@ -79,7 +78,3 @@ remaining per player; preflop position controls use the 100BB starting stacks.
 Training on preflop is already part of full-hand PPO and CFR. The new coverage
 records make that participation inspectable. This is an initial model, not a
 solved preflop chart or a GTO certificate.
-
-Validation: all 54 Python tests pass, including loaded-model analysis of the
-100BB preflop examples in both positions. JavaScript syntax and direct
-street-transition checks also pass.

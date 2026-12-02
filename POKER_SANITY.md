@@ -15,7 +15,7 @@ the diagnostic below and inspect its review findings, not just its exit status:
 Use a distinct filename for every pass. Existing evidence and models must stay
 intact. Add a new regression case when a real mistake is discovered. Explain
 the poker reasoning, exact trigger, shared-code fix, measured before/after
-behavior, and remaining uncertainty in the progress log and user report.
+behavior, and remaining uncertainty in the audit findings and user report.
 
 Review checklist:
 
