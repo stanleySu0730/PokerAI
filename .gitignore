@@ -1,8 +1,10 @@
 __pycache__/
 *.pyc
 .venv/
-.idea/*
-!.idea/runConfigurations/
+.idea/
+/Open_PokerAI.cmd
+/Open_PokerAI_UI.cmd
+/results_verified/
 *.egg-info/
 tests/.tmp/
 tmp/
